@@ -172,9 +172,60 @@ def extract_how(text):
     return "조건 확인"
 
 
+# ---------- 필터 ----------
+def load_excludes():
+    p = ROOT / "excludes.txt"
+    words, urls = [], []
+    if p.exists():
+        for line in p.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            (urls if line.startswith("http") else words).append(line)
+    return words, urls
+
+
+def clean_title(title):
+    # 언론사 꼬리표, [단독]·[포토] 같은 머리말 제거
+    t = re.sub(r"^\s*(\[[^\]]{1,10}\]|【[^】]{1,10}】)\s*", "", title)
+    return re.sub(r"\s+[-|]\s+[^-|]{1,20}$", "", t).strip()
+
+
+def brand_is_subject(title, names):
+    """제목의 첫 덩어리(쉼표·가운뎃점·말줄임표·공백 전)에 브랜드가 있어야 주인공으로 인정."""
+    head = re.split(r"[,，·…:\s]", clean_title(title), maxsplit=1)[0].lower()
+    return any(n.lower() in head for n in names)
+
+
+def focus_text(body, names, limit=2500):
+    """본문 앞부분에서 브랜드가 언급된 문장만 남김 (관련기사·광고 문구 배제)."""
+    body = body[:limit]
+    sents = re.split(r"(?<=[.!?다])\s+", body)
+    keep = [s for s in sents if any(n.lower() in s.lower() for n in names)]
+    return " ".join(keep)
+
+
+def sane_benefit(benefit):
+    m = re.search(r"(\d{1,3})\s*%", benefit)
+    if m and int(m.group(1)) > 70:      # 85%, 99% 같은 비현실적 수치는 대개 오탐
+        return False
+    m = re.search(r"([\d,]+)\s*원", benefit)
+    if m:
+        won = int(m.group(1).replace(",", "") or 0)
+        if won < 300 or won > 100000:   # 너무 작거나 큰 금액
+            return False
+    return True
+
+
+def extract_partner(title):
+    m = re.search(r"([가-힣A-Za-z]{1,6}(?:카드|페이|은행))", title)
+    return m.group(1) if m else None
+
+
 # ---------- 메인 ----------
 def collect():
     events, log = [], []
+    ex_words, ex_urls = load_excludes()
     for b in load_brands():
         try:
             items = search_news(b)
@@ -187,9 +238,18 @@ def collect():
                 break
             if (TODAY - it["pub"]).days > MAX_ARTICLE_AGE_DAYS:
                 continue
-            if not any(name.lower() in it["title"].lower() for name in b["names"]):
+            title = it["title"]
+            if not brand_is_subject(title, b["names"]):
+                if any(n.lower() in title.lower() for n in b["names"]):
+                    log.append(f"[제외: 주인공 아님] {title}")
                 continue
-            if not any(w in it["title"] for w in EVENT_WORDS):
+            if not any(w in title + it["desc"] for w in EVENT_WORDS):
+                continue
+            if it["url"] in ex_urls:
+                continue
+            hit = next((w for w in ex_words if w in title + " " + it["desc"]), None)
+            if hit:
+                log.append(f"[제외: 키워드 '{hit}'] {title}")
                 continue
             n += 1
             try:
@@ -197,22 +257,35 @@ def collect():
             except Exception as ex:
                 log.append(f"[본문 실패] {it['url']}: {ex}")
                 body = ""
-            text = it["title"] + " " + it["desc"] + " " + body
-            period = extract_period(text, it["pub"])
-            benefit = extract_benefit(it["title"]) or extract_benefit(it["desc"]) or extract_benefit(body)
+            body = focus_text(body, b["names"])
+            # 제목 → 요약 → 브랜드 언급 문장 순으로 우선 탐색
+            period = None
+            for src in (title, it["desc"], body):
+                period = extract_period(src, it["pub"])
+                if period:
+                    break
+            benefit = extract_benefit(title) or extract_benefit(it["desc"]) or extract_benefit(body)
             if not period or not benefit:
-                log.append(f"[제외: {'기간' if not period else '혜택'} 없음] {it['title']}")
+                log.append(f"[제외: {'기간' if not period else '혜택'} 없음] {title}")
+                continue
+            if not sane_benefit(benefit):
+                log.append(f"[제외: 수치 이상 '{benefit}'] {title}")
                 continue
             start, end = period
             if end < TODAY:
-                log.append(f"[제외: 종료됨 {end}] {it['title']}")
+                log.append(f"[제외: 종료됨 {end}] {title}")
                 continue
+            if (start - it["pub"]).days > 45:
+                log.append(f"[제외: 시작일이 너무 멂 {start}] {title}")
+                continue
+            partner = extract_partner(clean_title(title))
+            text = title + " " + it["desc"] + " " + body
             events.append({
                 "brand": b["brand"],
                 "category": b["category"],
-                "title": re.sub(r"\s*[-|]\s*[^-|]+$", "", it["title"]).strip()[:60],
+                "title": clean_title(title)[:60],
                 "benefit": benefit,
-                "how": extract_how(text),
+                "how": f"{partner} 결제" if partner else extract_how(text),
                 "start": start.isoformat(),
                 "end": end.isoformat(),
                 "url": it["url"],
@@ -223,13 +296,23 @@ def collect():
     return events, log
 
 
+MAX_EVENTS_PER_BRAND = 2
+
+
+def _similar(a, b):
+    a, b = set(re.findall(r"[가-힣A-Za-z0-9]{2,}", a)), set(re.findall(r"[가-힣A-Za-z0-9]{2,}", b))
+    return len(a & b) / max(1, min(len(a), len(b))) >= 0.5
+
+
 def dedupe(events):
-    seen, out = set(), []
-    for e in sorted(events, key=lambda x: (x["brand"], x["end"], x["benefit"])):
-        key = (e["brand"], e["end"])
-        if key in seen:
+    """같은 브랜드에서 비슷한 제목·같은 혜택은 하나만, 브랜드당 최대 2건."""
+    out = []
+    for e in sorted(events, key=lambda x: x["end"]):
+        same = [o for o in out if o["brand"] == e["brand"]]
+        if len(same) >= MAX_EVENTS_PER_BRAND:
             continue
-        seen.add(key)
+        if any(o["benefit"] == e["benefit"] or _similar(o["title"], e["title"]) for o in same):
+            continue
         out.append(e)
     return out
 
@@ -251,7 +334,9 @@ def main():
     out = {"updated": datetime.now(KST).isoformat(timespec="minutes"), "count": len(events), "events": events}
     (ROOT / "events.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"저장: {len(events)}건")
-    print("\n".join(log), file=sys.stderr)
+    # 무엇이 왜 빠졌는지 저장소에서 바로 볼 수 있게 기록
+    (ROOT / "run_log.txt").write_text(
+        f"{out['updated']} · 저장 {len(events)}건\n\n" + "\n".join(log) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
