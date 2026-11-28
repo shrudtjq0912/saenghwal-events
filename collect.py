@@ -72,6 +72,8 @@ def fetch_text(url):
     image = og.get("content") if og else None
     if image and re.search(r"logo|noimage|no_image|default|blank", image, re.I):
         image = None  # 언론사 로고·기본 이미지는 버림
+    if image:  # 썸네일(_v150) 대신 원본 해상도 주소로
+        image = re.sub(r"/news/thumbnail/(\d+/[\d_]+?)_v\d+\.(\w+)$", r"/news/photo/\1.\2", image)
     for tag in soup(["script", "style", "nav", "footer", "header", "aside"]):
         tag.decompose()
     node = soup.find("article") or soup.find(id=re.compile("article|news|content", re.I)) or soup.body
