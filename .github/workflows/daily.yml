@@ -1,0 +1,27 @@
+name: collect-events
+
+on:
+  schedule:
+    - cron: "17 0 * * *"   # 매일 09:17 KST
+  workflow_dispatch:        # Actions 탭에서 수동 실행 가능
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - run: python collect.py
+      - name: Commit if changed
+        run: |
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          git add events.json
+          git diff --cached --quiet || git commit -m "events: $(date -u +%F)"
+          git push
