@@ -13,3 +13,6 @@ B2B
 매출
 실적
 주가
+
+# 사진만 빼고 싶을 때: img:사진주소  또는  img:브랜드명 (그 브랜드 사진 전부 제외)
+img:https://cdn.bizwnews.com/news/photo/202611/152254_169715_3728.jpg
