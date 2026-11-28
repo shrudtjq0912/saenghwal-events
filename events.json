@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:18+09:00",
+  "updated": "2026-11-28T16:30+09:00",
   "count": 5,
   "events": [
     {
@@ -7,7 +7,11 @@
       "category": "커피",
       "title": "컴포즈커피, 삼성카드와 제휴 프로모션 진행…30일까지 결제 금액 10% 할인",
       "benefit": "10% 할인",
-      "how": "삼성카드 결제",
+      "how": "5,000원 이상 결제",
+      "conditions": [
+        "11.26~11.30",
+        "5,000원 이상 결제 시"
+      ],
       "start": "2026-11-26",
       "end": "2026-11-30",
       "url": "https://www.betanews.net/article/view/beta202611260059",
@@ -20,7 +24,11 @@
       "category": "편의점",
       "title": "GS25, 이달 말까지 ‘와인·위스키 할인 행사’ 전개…1만원대 보르도 와인부터 프리미엄 위스키까지",
       "benefit": "최대 30% 할인",
-      "how": "조건 확인",
+      "how": "삼성카드 결제",
+      "conditions": [
+        "11.1~11.30",
+        "삼성카드 결제 시"
+      ],
       "start": "2026-11-01",
       "end": "2026-11-30",
       "url": "https://www.bizwnews.com/news/articleView.html?idxno=152254",
@@ -34,6 +42,10 @@
       "title": "bhc, 블랙프라이데이 프로모션…치킨 교환권·할인 쿠폰 증정",
       "benefit": "500원 쿠폰",
       "how": "앱에서 주문",
+      "conditions": [
+        "11.24~11.30",
+        "앱 주문 시"
+      ],
       "start": "2026-11-24",
       "end": "2026-11-30",
       "url": "https://www.dailysmart.co.kr/news/articleView.html?idxno=133028",
@@ -44,13 +56,18 @@
     {
       "brand": "쿠팡이츠",
       "category": "배달",
-      "title": "쿠팡이츠, 광주 전통시장 30여곳 할인 기획전…3000원 쿠폰 제공",
-      "benefit": "3000원 쿠폰",
+      "title": "쿠팡이츠, 광주 전통시장 온라인 판로 확대",
+      "benefit": "3000원 할인",
       "how": "앱에서 주문",
+      "conditions": [
+        "11.16~12.8",
+        "5000원 이상 주문 시",
+        "앱 주문 시"
+      ],
       "start": "2026-11-16",
       "end": "2026-12-08",
-      "url": "https://www.thepowernews.co.kr/view.php?ud=202611161631387848de3f0aa1be_7",
-      "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261116163201042220de3f0aa1be2208661207.jpg&nmt=7",
+      "url": "https://www.4th.kr/news/articleView.html?idxno=2121987",
+      "image": "https://cdn.4th.kr/news/photo/202611/2121987_224324_4424.jpg",
       "checked": "2026-11-28",
       "source": "auto"
     },
@@ -60,6 +77,9 @@
       "title": "세븐일레븐, 연말 홈파티 시즌 맞아 치킨·피자 할인판매",
       "benefit": "2000원 할인",
       "how": "조건 확인",
+      "conditions": [
+        "12.18 하루"
+      ],
       "start": "2026-12-18",
       "end": "2026-12-18",
       "url": "http://www.newslock.co.kr/news/articleView.html?idxno=140996",
