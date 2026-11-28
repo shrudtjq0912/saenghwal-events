@@ -223,6 +223,38 @@ def sane_benefit(benefit):
     return True
 
 
+COND_PATS = [
+    (r"(\d[\d,]*\s*원)\s*이상\s*(결제|구매|주문)", lambda m: f"{m.group(1).replace(' ', '')} 이상 {m.group(2)} 시"),
+    (r"([가-힣A-Za-z]{2,8}(?:카드|페이))\s*(?:로|으로)?\s*결제", lambda m: f"{m.group(1)} 결제 시"),
+    (r"(?:앱|애플리케이션)[^.]{0,30}?주문", lambda m: "앱 주문 시"),
+    (r"매주\s*([월화수목금토일])요일", lambda m: f"매주 {m.group(1)}요일만"),
+    (r"매일\s*(?:오전|오후)?\s*\d{1,2}시", lambda m: re.sub(r"\s+", " ", m.group(0))),
+    (r"선착순\s*(\d[\d,]*\s*명)", lambda m: f"선착순 {m.group(1).replace(' ', '')}"),
+    (r"추첨(?:을\s*통해)?\s*(\d[\d,]*\s*명)", lambda m: f"추첨 {m.group(1).replace(' ', '')}"),
+    (r"1인\s*(?:당\s*)?(\d+)\s*회", lambda m: f"1인 {m.group(1)}회"),
+    (r"중복\s*(?:사용|적용|할인)\s*(?:이\s*)?(?:불가|안\s*돼|되지\s*않)", lambda m: "다른 할인과 중복 불가"),
+    (r"([가-힣]{2,4})\s*지역\s*(?:한정|매장|에서만)", lambda m: f"{m.group(1)} 지역 한정"),
+    (r"(?:일부|참여)\s*매장\s*(?:제외|한정|에서만)", lambda m: "일부 매장 제외·참여 매장만"),
+    (r"신규\s*(?:회원|가입|고객)", lambda m: "신규 회원 대상"),
+    (r"재고\s*소진\s*시", lambda m: "재고 소진 시 조기 종료"),
+]
+
+
+def extract_conditions(text, start, end, max_items=4):
+    """기사에서 조건을 개조식 짧은 문장으로 뽑음. 첫 줄은 항상 기간."""
+    period = f"{start.month}.{start.day}~{end.month}.{end.day}" if start != end else f"{end.month}.{end.day} 하루"
+    out = [period]
+    for pat, fmt in COND_PATS:
+        m = re.search(pat, text)
+        if m:
+            c = fmt(m)
+            if c not in out and len(c) <= 24:
+                out.append(c)
+        if len(out) >= max_items:
+            break
+    return out
+
+
 def extract_partner(title):
     m = re.search(r"([가-힣A-Za-z]{1,6}(?:카드|페이|은행))", title)
     return m.group(1) if m else None
@@ -284,14 +316,18 @@ def collect():
             if (start - it["pub"]).days > 45:
                 log.append(f"[제외: 시작일이 너무 멂 {start}] {title}")
                 continue
-            partner = extract_partner(clean_title(title))
             text = title + " " + it["desc"] + " " + body
+            conditions = extract_conditions(text, start, end)
+            # 결제수단은 본문 조건에서 찾은 것을 우선 (제목만 보면 엉뚱한 제휴사를 잡음)
+            pay = next((c[:-5] for c in conditions if c.endswith(" 결제 시")), None)
+            partner = pay or extract_partner(clean_title(title))
             events.append({
                 "brand": b["brand"],
                 "category": b["category"],
                 "title": clean_title(title)[:60],
                 "benefit": benefit,
                 "how": f"{partner} 결제" if partner else extract_how(text),
+                "conditions": conditions,
                 "start": start.isoformat(),
                 "end": end.isoformat(),
                 "url": it["url"],
