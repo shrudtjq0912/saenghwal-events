@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:30+09:00",
+  "updated": "2026-11-28T16:34+09:00",
   "count": 5,
   "events": [
     {
@@ -7,7 +7,7 @@
       "category": "커피",
       "title": "컴포즈커피, 삼성카드와 제휴 프로모션 진행…30일까지 결제 금액 10% 할인",
       "benefit": "10% 할인",
-      "how": "5,000원 이상 결제",
+      "how": "삼성카드 결제",
       "conditions": [
         "11.26~11.30",
         "5,000원 이상 결제 시"
@@ -56,8 +56,8 @@
     {
       "brand": "쿠팡이츠",
       "category": "배달",
-      "title": "쿠팡이츠, 광주 전통시장 온라인 판로 확대",
-      "benefit": "3000원 할인",
+      "title": "쿠팡이츠, 광주 전통시장 30여곳 할인 기획전…3000원 쿠폰 제공",
+      "benefit": "3000원 쿠폰",
       "how": "앱에서 주문",
       "conditions": [
         "11.16~12.8",
@@ -66,8 +66,8 @@
       ],
       "start": "2026-11-16",
       "end": "2026-12-08",
-      "url": "https://www.4th.kr/news/articleView.html?idxno=2121987",
-      "image": "https://cdn.4th.kr/news/photo/202611/2121987_224324_4424.jpg",
+      "url": "https://www.thepowernews.co.kr/view.php?ud=202611161631387848de3f0aa1be_7",
+      "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261116163201042220de3f0aa1be2208661207.jpg&nmt=7",
       "checked": "2026-11-28",
       "source": "auto"
     },
