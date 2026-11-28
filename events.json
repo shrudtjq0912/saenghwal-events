@@ -1,0 +1,138 @@
+{
+  "updated": "2026-11-28T16:00+09:00",
+  "count": 11,
+  "events": [
+    {
+      "brand": "GS25",
+      "category": "편의점",
+      "title": "GS25, 와인·위스키 할인 행사…연말 주류 수요 공략",
+      "benefit": "20% 할인",
+      "how": "조건 확인",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2018137",
+      "checked": "2026-11-28",
+      "source": "auto"
+    },
+    {
+      "brand": "bhc",
+      "category": "치킨·피자",
+      "title": "bhc, 블랙프라이데이 프로모션…치킨 교환권·할인 쿠폰 증정",
+      "benefit": "500원 쿠폰",
+      "how": "앱에서 주문",
+      "start": "2026-11-24",
+      "end": "2026-11-30",
+      "url": "https://www.dailysmart.co.kr/news/articleView.html?idxno=133028",
+      "checked": "2026-11-28",
+      "source": "auto"
+    },
+    {
+      "brand": "컴포즈커피",
+      "category": "커피",
+      "title": "컴포즈커피, 삼성카드와 제휴 프로모션 진행…30일까지 결제 금액 10% 할인",
+      "benefit": "10% 할인",
+      "how": "앱에서 주문",
+      "start": "2026-11-26",
+      "end": "2026-11-30",
+      "url": "https://www.betanews.net/article/view/beta202611260059",
+      "checked": "2026-11-28",
+      "source": "auto"
+    },
+    {
+      "brand": "교촌",
+      "category": "치킨·피자",
+      "title": "신한은행, SOL 체크카드 고객 교촌치킨 할인 이벤트 진행",
+      "benefit": "2000원 할인",
+      "how": "앱에서 주문",
+      "start": "2026-12-02",
+      "end": "2026-12-06",
+      "url": "https://www.finomy.com/news/articleView.html?idxno=268062",
+      "checked": "2026-11-28",
+      "source": "auto"
+    },
+    {
+      "brand": "쿠팡이츠",
+      "category": "배달",
+      "title": "쿠팡이츠, 광주 전통시장 30여곳 할인 기획전…3000원 쿠폰 제공",
+      "benefit": "3000원 쿠폰",
+      "how": "앱에서 주문",
+      "start": "2026-11-16",
+      "end": "2026-12-08",
+      "url": "https://www.thepowernews.co.kr/view.php?ud=202611161631387848de3f0aa1be_7",
+      "checked": "2026-11-28",
+      "source": "auto"
+    },
+    {
+      "brand": "롯데리아",
+      "category": "버거",
+      "title": "햄버거 먹었는데 의류 할인권이?…무신사·롯데리아 손잡고 최대 99% 세일",
+      "benefit": "85% 할인",
+      "how": "매장 방문",
+      "start": "2026-11-20",
+      "end": "2026-12-16",
+      "url": "https://www.segye.com/newsView/20261120503012",
+      "checked": "2026-11-28",
+      "source": "auto"
+    },
+    {
+      "brand": "세븐일레븐",
+      "category": "편의점",
+      "title": "세븐일레븐, 연말 홈파티 시즌 맞아 치킨·피자 할인판매",
+      "benefit": "2000원 할인",
+      "how": "조건 확인",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "url": "http://www.newslock.co.kr/news/articleView.html?idxno=140996",
+      "checked": "2026-11-28",
+      "source": "auto"
+    },
+    {
+      "brand": "스타벅스",
+      "category": "커피",
+      "title": "스타벅스, 연말 기업 선물 할인 확대…카드 구매액 최대 5% 추가 증정",
+      "benefit": "최대 30% 할인",
+      "how": "앱에서 주문",
+      "start": "2026-11-18",
+      "end": "2026-12-21",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=89741",
+      "checked": "2026-11-28",
+      "source": "auto"
+    },
+    {
+      "brand": "세븐일레븐",
+      "category": "편의점",
+      "title": "세븐일레븐, 연말 즉석식품 할인 확대…고물가 속 홈파티 수요 공략",
+      "benefit": "2000원 할인",
+      "how": "앱에서 주문",
+      "start": "2026-11-26",
+      "end": "2026-12-25",
+      "url": "https://www.inews24.com/view/zp/2030745",
+      "checked": "2026-11-28",
+      "source": "auto"
+    },
+    {
+      "brand": "스타벅스",
+      "category": "커피",
+      "title": "스타벅스, 크리스마스 홀케이크 사전예약…할인·사은품 혜택 제공",
+      "benefit": "10% 할인",
+      "how": "앱에서 주문",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "url": "https://www.entv.kr/news/articleView.html?idxno=221907",
+      "checked": "2026-11-28",
+      "source": "auto"
+    },
+    {
+      "brand": "세븐일레븐",
+      "category": "편의점",
+      "title": "세븐일레븐 연말 홈파티 수요 선점한다…대대적 할인 행사",
+      "benefit": "2000원 할인",
+      "how": "앱에서 주문",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://www.fnnews.com/news/202611260930186221",
+      "checked": "2026-11-28",
+      "source": "auto"
+    }
+  ]
+}
