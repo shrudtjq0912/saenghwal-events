@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T16:07+09:00",
-  "count": 6,
+  "updated": "2026-11-28T16:13+09:00",
+  "count": 4,
   "events": [
     {
       "brand": "컴포즈커피",
@@ -11,18 +11,7 @@
       "start": "2026-11-26",
       "end": "2026-11-30",
       "url": "https://www.betanews.net/article/view/beta202611260059",
-      "checked": "2026-11-28",
-      "source": "auto"
-    },
-    {
-      "brand": "컴포즈커피",
-      "category": "커피",
-      "title": "컴포즈커피, 삼성카드와 최대 500원 즉시 할인 혜택 제공",
-      "benefit": "500원 할인",
-      "how": "삼성카드 결제",
-      "start": "2026-11-26",
-      "end": "2026-11-30",
-      "url": "https://www.bizwnews.com/news/articleView.html?idxno=153314",
+      "image": "https://www.betanews.net/data/beta/image/2026/11/26/beta20261126000050.jpg",
       "checked": "2026-11-28",
       "source": "auto"
     },
@@ -35,6 +24,7 @@
       "start": "2026-11-01",
       "end": "2026-11-30",
       "url": "https://www.bizwnews.com/news/articleView.html?idxno=152254",
+      "image": "https://cdn.bizwnews.com/news/thumbnail/202611/152254_169715_3728_v150.jpg",
       "checked": "2026-11-28",
       "source": "auto"
     },
@@ -47,18 +37,7 @@
       "start": "2026-11-24",
       "end": "2026-11-30",
       "url": "https://www.dailysmart.co.kr/news/articleView.html?idxno=133028",
-      "checked": "2026-11-28",
-      "source": "auto"
-    },
-    {
-      "brand": "쿠팡이츠",
-      "category": "배달",
-      "title": "쿠팡이츠, 광주 전통시장 온라인 판로 확대",
-      "benefit": "3000원 할인",
-      "how": "앱에서 주문",
-      "start": "2026-11-16",
-      "end": "2026-12-08",
-      "url": "https://www.4th.kr/news/articleView.html?idxno=2121987",
+      "image": "https://cdn.dailysmart.co.kr/news/photo/202611/133028_132309_616.png",
       "checked": "2026-11-28",
       "source": "auto"
     },
@@ -71,6 +50,7 @@
       "start": "2026-12-18",
       "end": "2026-12-18",
       "url": "http://www.newslock.co.kr/news/articleView.html?idxno=140996",
+      "image": "https://cdn.newslock.co.kr/news/thumbnail/202611/140996_128006_3732_v150.jpg",
       "checked": "2026-11-28",
       "source": "auto"
     }
