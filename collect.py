@@ -311,7 +311,8 @@ def dedupe(events):
         same = [o for o in out if o["brand"] == e["brand"]]
         if len(same) >= MAX_EVENTS_PER_BRAND:
             continue
-        if any(o["benefit"] == e["benefit"] or _similar(o["title"], e["title"]) for o in same):
+        if any(o["benefit"] == e["benefit"] or _similar(o["title"], e["title"])
+               or (o["start"], o["end"]) == (e["start"], e["end"]) for o in same):
             continue
         out.append(e)
     return out
