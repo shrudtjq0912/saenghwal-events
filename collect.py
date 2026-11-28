@@ -68,11 +68,15 @@ def fetch_text(url):
     r = requests.get(url, headers=UA, timeout=15)
     r.encoding = r.apparent_encoding or r.encoding
     soup = BeautifulSoup(r.text, "html.parser")
+    og = soup.find("meta", attrs={"property": "og:image"})
+    image = og.get("content") if og else None
+    if image and re.search(r"logo|noimage|no_image|default|blank", image, re.I):
+        image = None  # 언론사 로고·기본 이미지는 버림
     for tag in soup(["script", "style", "nav", "footer", "header", "aside"]):
         tag.decompose()
     node = soup.find("article") or soup.find(id=re.compile("article|news|content", re.I)) or soup.body
     text = node.get_text(" ", strip=True) if node else ""
-    return re.sub(r"\s+", " ", text)[:6000]
+    return re.sub(r"\s+", " ", text)[:6000], image
 
 
 # ---------- 추출 ----------
@@ -253,10 +257,10 @@ def collect():
                 continue
             n += 1
             try:
-                body = fetch_text(it["url"])
+                body, image = fetch_text(it["url"])
             except Exception as ex:
                 log.append(f"[본문 실패] {it['url']}: {ex}")
-                body = ""
+                body, image = "", None
             body = focus_text(body, b["names"])
             # 제목 → 요약 → 브랜드 언급 문장 순으로 우선 탐색
             period = None
@@ -289,6 +293,7 @@ def collect():
                 "start": start.isoformat(),
                 "end": end.isoformat(),
                 "url": it["url"],
+                "image": image,
                 "checked": TODAY.isoformat(),
                 "source": "auto",
             })
