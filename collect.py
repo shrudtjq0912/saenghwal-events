@@ -187,8 +187,14 @@ def load_excludes():
             line = line.strip()
             if not line or line.startswith("#"):
                 continue
+            if line.startswith("img:"):      # img:주소 → 그 사진만 빼고 이벤트는 유지
+                IMG_BLOCK.add(line[4:].strip())
+                continue
             (urls if line.startswith("http") else words).append(line)
     return words, urls
+
+
+IMG_BLOCK = set()
 
 
 def clean_title(title):
@@ -331,7 +337,7 @@ def collect():
                 "start": start.isoformat(),
                 "end": end.isoformat(),
                 "url": it["url"],
-                "image": image,
+                "image": None if (image in IMG_BLOCK or b["brand"] in IMG_BLOCK) else image,
                 "checked": TODAY.isoformat(),
                 "source": "auto",
             })
