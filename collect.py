@@ -319,7 +319,7 @@ def collect():
             text = title + " " + it["desc"] + " " + body
             conditions = extract_conditions(text, start, end)
             # 결제수단은 본문 조건에서 찾은 것을 우선 (제목만 보면 엉뚱한 제휴사를 잡음)
-            pay = next((c[:-5] for c in conditions if c.endswith(" 결제 시")), None)
+            pay = next((c[:-5] for c in conditions if re.search(r"(카드|페이) 결제 시$", c)), None)
             partner = pay or extract_partner(clean_title(title))
             events.append({
                 "brand": b["brand"],
