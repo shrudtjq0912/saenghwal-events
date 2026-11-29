@@ -182,11 +182,32 @@ def normalize_benefit(benefit):
     return b
 
 
+def extract_cap(text):
+    """'최대 500원', '최대 5천원' 같은 할인 한도를 원 단위로."""
+    m = re.search(r"최대\s*([\d,]+)\s*(천|만)?\s*원", text)
+    if not m:
+        return None
+    won = int(m.group(1).replace(",", "") or 0) * {"천": 1000, "만": 10000}.get(m.group(2), 1)
+    return won if 0 < won <= 100000 else None
+
+
+def apply_cap(benefit, text):
+    """% 할인인데 금액 한도가 있으면 표기에 붙이고 (점수는 한도 기준)."""
+    if "%" not in benefit or "원" in benefit:
+        return benefit
+    cap = extract_cap(text)
+    return f"{benefit} (최대 {cap:,}원)" if cap else benefit
+
+
 def benefit_score(benefit):
     """배너 정렬용 할인 강도 점수 (클수록 큰 할인). %는 그대로, 원은 대략 환산."""
     m = re.search(r"(\d{1,3})\s*%", benefit)
     if m:
-        return int(m.group(1))
+        pct = int(m.group(1))
+        cap = re.search(r"최대 ([\d,]+)원\)", benefit)
+        if cap:   # 한도가 있으면 한도 금액 기준 점수와 비교해 작은 쪽
+            return min(pct, round(int(cap.group(1).replace(",", "")) / 250))
+        return pct
     if re.search(r"1\s*\+\s*1|반값", benefit):
         return 50
     if re.search(r"2\s*\+\s*1", benefit):
@@ -270,6 +291,7 @@ COND_PATS = [
     (r"선착순\s*(\d[\d,]*\s*명)", lambda m: f"선착순 {m.group(1).replace(' ', '')}"),
     (r"추첨(?:을\s*통해)?\s*(\d[\d,]*\s*명)", lambda m: f"추첨 {m.group(1).replace(' ', '')}"),
     (r"1인\s*(?:당\s*)?(\d+)\s*회", lambda m: f"1인 {m.group(1)}회"),
+    (r"(?:기간\s*(?:내|중)\s*)?(?:최초\s*)?1회\s*(?:한정|만|에\s*한해)", lambda m: "기간 중 1회"),
     (r"중복\s*(?:사용|적용|할인)\s*(?:이\s*)?(?:불가|안\s*돼|되지\s*않)", lambda m: "다른 할인과 중복 불가"),
     (r"([가-힣]{2,4})\s*지역\s*(?:한정|매장|에서만)", lambda m: f"{m.group(1)} 지역 한정"),
     (r"(?:일부|참여)\s*매장\s*(?:제외|한정|에서만)", lambda m: "일부 매장 제외·참여 매장만"),
@@ -344,7 +366,7 @@ def collect():
             if not period or not benefit:
                 log.append(f"[제외: {'기간' if not period else '혜택'} 없음] {title}")
                 continue
-            benefit = normalize_benefit(benefit)
+            benefit = apply_cap(normalize_benefit(benefit), title + " " + it["desc"] + " " + body)
             if not sane_benefit(benefit):
                 log.append(f"[제외: 수치 이상 '{benefit}'] {title}")
                 continue
