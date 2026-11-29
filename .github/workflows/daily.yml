@@ -2,7 +2,10 @@ name: collect-events
 
 on:
   schedule:
-    - cron: "17 0 * * *"   # 매일 09:17 KST
+    # GitHub는 혼잡할 때 예약 실행을 건너뛸 수 있어서 하루 3번 시도 (결과는 같아서 중복 실행해도 무방)
+    - cron: "17 0 * * *"    # 09:17 KST
+    - cron: "43 3 * * *"    # 12:43 KST
+    - cron: "29 9 * * *"    # 18:29 KST
   workflow_dispatch:        # Actions 탭에서 수동 실행 가능
 
 permissions:
