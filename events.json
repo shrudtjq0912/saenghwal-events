@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T16:41+09:00",
-  "count": 8,
+  "updated": "2026-11-30T03:01+09:00",
+  "count": 7,
   "events": [
     {
       "brand": "컴포즈커피",
@@ -17,7 +17,7 @@
       "end": "2026-11-30",
       "url": "https://www.betanews.net/article/view/beta202611260059",
       "image": "https://www.betanews.net/data/beta/image/2026/11/26/beta20261126000050.jpg",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "source": "auto"
     },
     {
@@ -35,7 +35,7 @@
       "end": "2026-11-30",
       "url": "https://www.bizwnews.com/news/articleView.html?idxno=152254",
       "image": null,
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "source": "auto"
     },
     {
@@ -53,7 +53,7 @@
       "end": "2026-11-30",
       "url": "https://www.dailysmart.co.kr/news/articleView.html?idxno=133028",
       "image": "https://cdn.dailysmart.co.kr/news/photo/202611/133028_132309_616.png",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "source": "auto"
     },
     {
@@ -71,7 +71,7 @@
       "end": "2026-11-30",
       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=489951",
       "image": "https://cdn.specialtimes.co.kr/news/photo/202611/489951_475127_735.jpg",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "source": "auto"
     },
     {
@@ -89,44 +89,25 @@
       "end": "2026-12-02",
       "url": "https://www.4th.kr/news/articleView.html?idxno=2122392",
       "image": "https://cdn.4th.kr/news/photo/202611/2122392_225049_051.jpg",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "source": "auto"
     },
     {
       "brand": "쿠팡이츠",
       "category": "배달",
-      "title": "쿠팡이츠, 광주 전통시장 온라인 판로 확대",
+      "title": "쿠팡이츠, 광주 전통시장 판로 확대…할인 기획전",
       "benefit": "3,000원 할인",
       "how": "앱에서 주문",
       "conditions": [
         "11.16~12.8",
-        "5000원 이상 주문 시",
-        "앱 주문 시"
+        "5000원 이상 주문 시"
       ],
       "score": 12,
       "start": "2026-11-16",
       "end": "2026-12-08",
-      "url": "https://www.4th.kr/news/articleView.html?idxno=2121987",
-      "image": "https://cdn.4th.kr/news/photo/202611/2121987_224324_4424.jpg",
-      "checked": "2026-11-29",
-      "source": "auto"
-    },
-    {
-      "brand": "KB국민카드",
-      "category": "결제수단",
-      "title": "KB국민카드, 연말연시 해외여행 할인 이벤트 진행",
-      "benefit": "최대 20% 할인",
-      "how": "체크카드 결제",
-      "conditions": [
-        "11.13~12.10",
-        "체크카드 결제 시"
-      ],
-      "score": 20,
-      "start": "2026-11-13",
-      "end": "2026-12-10",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=300844",
-      "image": "https://cdn.financialpost.co.kr/news/photo/202611/300844_401318_416.jpg",
-      "checked": "2026-11-29",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=301216",
+      "image": "https://cdn.financialpost.co.kr/news/photo/202611/301216_402301_5430.jpg",
+      "checked": "2026-11-30",
       "source": "auto"
     },
     {
@@ -143,7 +124,7 @@
       "end": "2026-12-18",
       "url": "http://www.newslock.co.kr/news/articleView.html?idxno=140996",
       "image": "https://cdn.newslock.co.kr/news/photo/202611/140996_128006_3732.jpg",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "source": "auto"
     }
   ]
