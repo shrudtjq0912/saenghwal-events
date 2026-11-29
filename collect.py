@@ -168,6 +168,24 @@ def extract_benefit(text):
     return None
 
 
+def benefit_score(benefit):
+    """배너 정렬용 할인 강도 점수 (클수록 큰 할인). %는 그대로, 원은 대략 환산."""
+    m = re.search(r"(\d{1,3})\s*%", benefit)
+    if m:
+        return int(m.group(1))
+    if re.search(r"1\s*\+\s*1|반값", benefit):
+        return 50
+    if re.search(r"2\s*\+\s*1", benefit):
+        return 33
+    if "무료" in benefit or re.search(r"(?<![\d,])0\s*원", benefit):
+        return 30
+    m = re.search(r"([\d,]+)\s*원", benefit)
+    if m:
+        won = int(m.group(1).replace(",", "") or 0)
+        return min(60, round(won / 250))   # 5,000원 ≈ 20점, 1만원 ≈ 40점
+    return 5
+
+
 def extract_how(text):
     if re.search(r"앱|애플리케이션|모바일 주문", text):
         return "앱에서 주문"
@@ -334,6 +352,7 @@ def collect():
                 "benefit": benefit,
                 "how": f"{partner} 결제" if partner else extract_how(text),
                 "conditions": conditions,
+                "score": benefit_score(benefit),
                 "start": start.isoformat(),
                 "end": end.isoformat(),
                 "url": it["url"],
