@@ -168,6 +168,20 @@ def extract_benefit(text):
     return None
 
 
+def normalize_benefit(benefit):
+    """표기를 숫자로 통일: 반값→50% 할인, 1+1→50% 할인(1+1), 2+1→33% 할인(2+1)."""
+    b = re.sub(r"\s+", " ", benefit).strip()
+    if re.fullmatch(r"반값", b):
+        return "50% 할인"
+    if re.fullmatch(r"1 ?\+ ?1", b):
+        return "50% 할인 (1+1)"
+    if re.fullmatch(r"2 ?\+ ?1", b):
+        return "33% 할인 (2+1)"
+    b = re.sub(r"(\d)\s+%", r"\1%", b)              # "30 %" → "30%"
+    b = re.sub(r"(\d{4,})원", lambda m: f"{int(m.group(1)):,}원", b)  # 3000원 → 3,000원
+    return b
+
+
 def benefit_score(benefit):
     """배너 정렬용 할인 강도 점수 (클수록 큰 할인). %는 그대로, 원은 대략 환산."""
     m = re.search(r"(\d{1,3})\s*%", benefit)
@@ -242,7 +256,7 @@ def sane_benefit(benefit):
     m = re.search(r"([\d,]+)\s*원", benefit)
     if m:
         won = int(m.group(1).replace(",", "") or 0)
-        if won < 300 or won > 100000:   # 너무 작거나 큰 금액
+        if 0 < won < 300 or won > 100000:   # 너무 작거나 큰 금액 (0원=무료는 허용)
             return False
     return True
 
@@ -330,6 +344,7 @@ def collect():
             if not period or not benefit:
                 log.append(f"[제외: {'기간' if not period else '혜택'} 없음] {title}")
                 continue
+            benefit = normalize_benefit(benefit)
             if not sane_benefit(benefit):
                 log.append(f"[제외: 수치 이상 '{benefit}'] {title}")
                 continue
