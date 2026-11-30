@@ -1,77 +1,24 @@
 {
-  "updated": "2026-11-30T23:24+09:00",
-  "count": 6,
+  "updated": "2026-12-01T07:45+09:00",
+  "count": 3,
   "events": [
     {
-      "brand": "컴포즈커피",
-      "category": "커피",
-      "title": "컴포즈커피, 삼성카드와 제휴 프로모션 진행…30일까지 결제 금액 10% 할인",
-      "benefit": "10% 할인 (최대 500원)",
-      "how": "삼성카드 결제",
-      "conditions": [
-        "11.26~11.30",
-        "5,000원 이상 결제 시"
-      ],
-      "score": 2,
-      "start": "2026-11-26",
-      "end": "2026-11-30",
-      "url": "https://www.betanews.net/article/view/beta202611260059",
-      "image": "https://www.betanews.net/data/beta/image/2026/11/26/beta20261126000050.jpg",
-      "checked": "2026-11-30",
-      "source": "auto"
-    },
-    {
-      "brand": "GS25",
-      "category": "편의점",
-      "title": "GS25, 이달 말까지 ‘와인·위스키 할인 행사’ 전개…1만원대 보르도 와인부터 프리미엄 위스키까지",
-      "benefit": "최대 30% 할인",
-      "how": "삼성카드 결제",
-      "conditions": [
-        "11.1~11.30",
-        "삼성카드 결제 시"
-      ],
-      "score": 30,
-      "start": "2026-11-01",
-      "end": "2026-11-30",
-      "url": "https://www.bizwnews.com/news/articleView.html?idxno=152254",
-      "image": null,
-      "checked": "2026-11-30",
-      "source": "auto"
-    },
-    {
-      "brand": "bhc",
-      "category": "치킨·피자",
-      "title": "bhc, 블랙프라이데이 프로모션…치킨 교환권·할인 쿠폰 증정",
-      "benefit": "500원 쿠폰",
+      "brand": "쿠팡이츠",
+      "category": "배달",
+      "title": "쿠팡이츠, 광주 전통시장 온라인 판로 확대",
+      "benefit": "3,000원 할인",
       "how": "앱에서 주문",
       "conditions": [
-        "11.24~11.30",
+        "11.16~12.8",
+        "5000원 이상 주문 시",
         "앱 주문 시"
       ],
-      "score": 2,
-      "start": "2026-11-24",
-      "end": "2026-11-30",
-      "url": "https://www.dailysmart.co.kr/news/articleView.html?idxno=133028",
-      "image": "https://cdn.dailysmart.co.kr/news/photo/202611/133028_132309_616.png",
-      "checked": "2026-11-30",
-      "source": "auto"
-    },
-    {
-      "brand": "LG유플러스",
-      "category": "통신사",
-      "title": "LG유플러스 강남구, 유독 50% 할인 2개월 혜택으로 유튜브 프리미엄 지금 바로 즐기기",
-      "benefit": "50% 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "11.25~11.30",
-        "신규 회원 대상"
-      ],
-      "score": 50,
-      "start": "2026-11-25",
-      "end": "2026-11-30",
-      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=489951",
-      "image": "https://cdn.specialtimes.co.kr/news/photo/202611/489951_475127_735.jpg",
-      "checked": "2026-11-30",
+      "score": 12,
+      "start": "2026-11-16",
+      "end": "2026-12-08",
+      "url": "https://www.4th.kr/news/articleView.html?idxno=2121987",
+      "image": "https://cdn.4th.kr/news/photo/202611/2121987_224324_4424.jpg",
+      "checked": "2026-12-01",
       "source": "auto"
     },
     {
@@ -88,24 +35,25 @@
       "end": "2026-12-18",
       "url": "http://www.newslock.co.kr/news/articleView.html?idxno=140996",
       "image": "https://cdn.newslock.co.kr/news/photo/202611/140996_128006_3732.jpg",
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "source": "auto"
     },
     {
       "brand": "KT",
       "category": "통신사",
-      "title": "KT, 12월 파리바게뜨·뚜레쥬르 4000원 할인…피자 반값",
-      "benefit": "4,000원 할인",
-      "how": "조건 확인",
+      "title": "KT, 연말 멤버십 혜택 강화…베이커리·외식 최대 50% 할인",
+      "benefit": "최대 50% 할인",
+      "how": "앱에서 주문",
       "conditions": [
-        "12.1~12.31"
+        "12.1~12.31",
+        "매일 2시"
       ],
-      "score": 16,
+      "score": 50,
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "url": "https://www.msn.com/ko-kr/lifestyle/other/kt-12%EC%9B%94-%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8-%EB%9A%9C%EB%A0%88%EC%A5%AC%EB%A5%B4-4000%EC%9B%90-%ED%95%A0%EC%9D%B8-%ED%94%BC%EC%9E%90-%EB%B0%98%EA%B0%92/ar-AA2iuTZD",
-      "image": null,
-      "checked": "2026-11-30",
+      "url": "https://www.newspim.com/news/view/20261130000810",
+      "image": "https://img.newspim.com/news/2026/11/30/2611301254133220_t1.jpg",
+      "checked": "2026-12-01",
       "source": "auto"
     }
   ]
