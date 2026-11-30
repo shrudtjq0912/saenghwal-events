@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T17:40+09:00",
-  "count": 8,
+  "updated": "2026-11-30T23:24+09:00",
+  "count": 6,
   "events": [
     {
       "brand": "컴포즈커피",
@@ -75,25 +75,6 @@
       "source": "auto"
     },
     {
-      "brand": "쿠팡이츠",
-      "category": "배달",
-      "title": "쿠팡이츠, 광주 전통시장 30여곳 할인 기획전…3000원 쿠폰 제공",
-      "benefit": "3,000원 쿠폰",
-      "how": "앱에서 주문",
-      "conditions": [
-        "11.16~12.8",
-        "5000원 이상 주문 시",
-        "앱 주문 시"
-      ],
-      "score": 12,
-      "start": "2026-11-16",
-      "end": "2026-12-08",
-      "url": "https://www.thepowernews.co.kr/view.php?ud=202611161631387848de3f0aa1be_7",
-      "image": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261116163201042220de3f0aa1be2208661207.jpg&nmt=7",
-      "checked": "2026-11-30",
-      "source": "auto"
-    },
-    {
       "brand": "세븐일레븐",
       "category": "편의점",
       "title": "세븐일레븐, 연말 홈파티 시즌 맞아 치킨·피자 할인판매",
@@ -111,37 +92,19 @@
       "source": "auto"
     },
     {
-      "brand": "배달의민족",
-      "category": "배달",
-      "title": "배민, 12월 한 달간 ‘배짱할인’ 진행…인기 외식 브랜드 대거 참여",
-      "benefit": "최대 30% 할인",
-      "how": "배달 주문",
+      "brand": "KT",
+      "category": "통신사",
+      "title": "KT, 12월 파리바게뜨·뚜레쥬르 4000원 할인…피자 반값",
+      "benefit": "4,000원 할인",
+      "how": "조건 확인",
       "conditions": [
         "12.1~12.31"
       ],
-      "score": 30,
+      "score": 16,
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "url": "https://www.dailysmart.co.kr/news/articleView.html?idxno=133336",
-      "image": "https://cdn.dailysmart.co.kr/news/photo/202611/133336_132622_201.png",
-      "checked": "2026-11-30",
-      "source": "auto"
-    },
-    {
-      "brand": "KT",
-      "category": "통신사",
-      "title": "KT, 연말 멤버십 혜택 강화…베이커리·외식 최대 50% 할인",
-      "benefit": "최대 50% 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.1~12.31",
-        "매일 2시"
-      ],
-      "score": 50,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "url": "https://www.newspim.com/news/view/20261130000810",
-      "image": "https://img.newspim.com/news/2026/11/30/2611301254133220_t1.jpg",
+      "url": "https://www.msn.com/ko-kr/lifestyle/other/kt-12%EC%9B%94-%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8-%EB%9A%9C%EB%A0%88%EC%A5%AC%EB%A5%B4-4000%EC%9B%90-%ED%95%A0%EC%9D%B8-%ED%94%BC%EC%9E%90-%EB%B0%98%EA%B0%92/ar-AA2iuTZD",
+      "image": null,
       "checked": "2026-11-30",
       "source": "auto"
     }
