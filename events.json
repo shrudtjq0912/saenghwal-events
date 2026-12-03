@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T12:05+09:00",
-  "count": 7,
+  "updated": "2026-12-03T20:49+09:00",
+  "count": 6,
   "events": [
     {
       "brand": "세븐일레븐",
@@ -55,23 +55,6 @@
       "source": "auto"
     },
     {
-      "brand": "배달의민족",
-      "category": "배달",
-      "title": "배민, 크리스마스 케이크 79종 사전예약…최대 1만3000원 할인",
-      "benefit": "3,000원 할인",
-      "how": "매장 방문",
-      "conditions": [
-        "12.1~12.18"
-      ],
-      "score": 12,
-      "start": "2026-12-01",
-      "end": "2026-12-18",
-      "url": "https://www.msn.com/ko-kr/money/topstories/%EB%B0%B0%EB%AF%BC-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%BC%80%EC%9D%B4%ED%81%AC-79%EC%A2%85-%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD-%EC%B5%9C%EB%8C%80-1%EB%A7%8C3000%EC%9B%90-%ED%95%A0%EC%9D%B8/ar-AA2izUMm",
-      "image": null,
-      "checked": "2026-12-03",
-      "source": "auto"
-    },
-    {
       "brand": "GS25",
       "category": "편의점",
       "title": "GS25, 겨울철 배달 수요 잡는다…퀵커머스 전용 할인 행사 진행",
@@ -91,7 +74,7 @@
     {
       "brand": "도미노피자",
       "category": "치킨·피자",
-      "title": "도미노피자, 12월 KT 멤버십 고객에 방문포장 50% 할인",
+      "title": "도미노피자, 12월 KT 고객 대상 방문포장 50% 할인",
       "benefit": "50% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -101,8 +84,8 @@
       "score": 50,
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "url": "https://www.msn.com/ko-kr/news/other/%EB%8F%84%EB%AF%B8%EB%85%B8%ED%94%BC%EC%9E%90-12%EC%9B%94-kt-%EB%A9%A4%EB%B2%84%EC%8B%AD-%EA%B3%A0%EA%B0%9D%EC%97%90-%EB%B0%A9%EB%AC%B8%ED%8F%AC%EC%9E%A5-50-%ED%95%A0%EC%9D%B8/ar-AA2izOT7",
-      "image": null,
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=75873",
+      "image": "https://cdn.newswhoplus.com/news/photo/202612/75873_116012_212.jpg",
       "checked": "2026-12-03",
       "source": "auto"
     },
