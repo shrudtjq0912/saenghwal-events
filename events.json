@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-05T03:11+09:00",
-  "count": 4,
+  "updated": "2026-12-05T17:01+09:00",
+  "count": 6,
   "events": [
+    {
+      "brand": "세븐일레븐",
+      "category": "편의점",
+      "title": "세븐일레븐, 연말 홈파티 수요 잡는다…프리미엄 샴페인 최대 25% 할인",
+      "benefit": "최대 25% 할인",
+      "how": "조건 확인",
+      "conditions": [
+        "11.29~12.9"
+      ],
+      "score": 25,
+      "start": "2026-11-29",
+      "end": "2026-12-09",
+      "url": "https://www.dailian.co.kr/news/view/1720927/%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90-%EC%97%B0%EB%A7%90-%ED%99%88%ED%8C%8C%ED%8B%B0-%EC%88%98%EC%9A%94-%EC%9E%A1%EB%8A%94%EB%8B%A4%ED%94%84-2026",
+      "image": "https://cdnimage.dailian.co.kr/news/202611/news_1795916833350_1720927_m_1.jpg",
+      "checked": "2026-12-05",
+      "source": "auto"
+    },
     {
       "brand": "컴포즈커피",
       "category": "커피",
@@ -51,6 +68,24 @@
       "end": "2026-12-31",
       "url": "https://www.mirae-biz.com/news/articleView.html?idxno=114054",
       "image": "https://www.mirae-biz.com/news/photo/202612/114054_120196_124.jpg",
+      "checked": "2026-12-05",
+      "source": "auto"
+    },
+    {
+      "brand": "도미노피자",
+      "category": "치킨·피자",
+      "title": "도미노피자, 12월 KT 고객 대상 방문포장 50% 할인",
+      "benefit": "50% 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.1~12.31",
+        "앱 주문 시"
+      ],
+      "score": 50,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=75873",
+      "image": "https://cdn.newswhoplus.com/news/photo/202612/75873_116012_212.jpg",
       "checked": "2026-12-05",
       "source": "auto"
     },
