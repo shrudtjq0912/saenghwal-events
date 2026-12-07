@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T03:03+09:00",
-  "count": 6,
+  "updated": "2026-12-07T17:32+09:00",
+  "count": 8,
   "events": [
     {
       "brand": "세븐일레븐",
@@ -16,6 +16,24 @@
       "end": "2026-12-09",
       "url": "https://www.dailian.co.kr/news/view/1720927/%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90-%EC%97%B0%EB%A7%90-%ED%99%88%ED%8C%8C%ED%8B%B0-%EC%88%98%EC%9A%94-%EC%9E%A1%EB%8A%94%EB%8B%A4%ED%94%84-2026",
       "image": "https://cdnimage.dailian.co.kr/news/202611/news_1795916833350_1720927_m_1.jpg",
+      "checked": "2026-12-07",
+      "source": "auto"
+    },
+    {
+      "brand": "롯데카드",
+      "category": "결제수단",
+      "title": "롯데카드, 제주 농가 상생할인기금 2억원 전달",
+      "benefit": "2,000원 할인",
+      "how": "롯데카드 결제",
+      "conditions": [
+        "11.26~12.9",
+        "롯데카드 결제 시"
+      ],
+      "score": 8,
+      "start": "2026-11-26",
+      "end": "2026-12-09",
+      "url": "https://www.newspim.com/news/view/20261126000213",
+      "image": "https://img.newspim.com/news/2026/11/26/2611260914398290_239_tc.jpg",
       "checked": "2026-12-07",
       "source": "auto"
     },
@@ -57,24 +75,25 @@
     {
       "brand": "GS25",
       "category": "편의점",
-      "title": "GS25, 겨울철 배달 수요 잡는다…퀵커머스 전용 할인 행사 진행",
-      "benefit": "10% 할인 (최대 3,000원)",
-      "how": "배달 주문",
+      "title": "GS25, FC서울 우승 기념품 할인…한정판 상품도 출시",
+      "benefit": "20% 할인",
+      "how": "GS페이 결제",
       "conditions": [
-        "12.1~12.31"
+        "12.6~12.20",
+        "GS페이 결제 시"
       ],
-      "score": 10,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "url": "https://www.mirae-biz.com/news/articleView.html?idxno=114054",
-      "image": "https://www.mirae-biz.com/news/photo/202612/114054_120196_124.jpg",
+      "score": 20,
+      "start": "2026-12-06",
+      "end": "2026-12-20",
+      "url": "https://www.yna.co.kr/view/AKR20261207041400030",
+      "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207041400030_01_i_P4.jpg",
       "checked": "2026-12-07",
       "source": "auto"
     },
     {
       "brand": "도미노피자",
       "category": "치킨·피자",
-      "title": "도미노피자, 12월 KT 멤버십 고객에 방문포장 50% 할인",
+      "title": "도미노피자, 12월 KT 고객 대상 방문포장 50% 할인",
       "benefit": "50% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -84,8 +103,8 @@
       "score": 50,
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "url": "https://www.msn.com/ko-kr/news/other/%EB%8F%84%EB%AF%B8%EB%85%B8%ED%94%BC%EC%9E%90-12%EC%9B%94-kt-%EB%A9%A4%EB%B2%84%EC%8B%AD-%EA%B3%A0%EA%B0%9D%EC%97%90-%EB%B0%A9%EB%AC%B8%ED%8F%AC%EC%9E%A5-50-%ED%95%A0%EC%9D%B8/ar-AA2izOT7",
-      "image": null,
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=75873",
+      "image": "https://cdn.newswhoplus.com/news/photo/202612/75873_116012_212.jpg",
       "checked": "2026-12-07",
       "source": "auto"
     },
@@ -103,6 +122,23 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261130000810",
       "image": "https://img.newspim.com/news/2026/11/30/2611301254133220_t1.jpg",
+      "checked": "2026-12-07",
+      "source": "auto"
+    },
+    {
+      "brand": "SKT",
+      "category": "통신사",
+      "title": "SK텔레콤, 연말연시 로밍 이벤트…최대 100만원 혜택",
+      "benefit": "50% 할인",
+      "how": "조건 확인",
+      "conditions": [
+        "12.6~1.31"
+      ],
+      "score": 50,
+      "start": "2026-12-06",
+      "end": "2027-01-31",
+      "url": "https://www.newspim.com/news/view/20261207000540",
+      "image": "https://img.newspim.com/news/2026/12/07/2612071110551280_t1.jpg",
       "checked": "2026-12-07",
       "source": "auto"
     }
