@@ -1,24 +1,7 @@
 {
-  "updated": "2026-12-08T08:06+09:00",
-  "count": 7,
+  "updated": "2026-12-08T20:02+09:00",
+  "count": 6,
   "events": [
-    {
-      "brand": "세븐일레븐",
-      "category": "편의점",
-      "title": "세븐일레븐, 연말 홈파티 수요 잡는다…프리미엄 샴페인 최대 25% 할인",
-      "benefit": "최대 25% 할인",
-      "how": "조건 확인",
-      "conditions": [
-        "11.29~12.9"
-      ],
-      "score": 25,
-      "start": "2026-11-29",
-      "end": "2026-12-09",
-      "url": "https://www.dailian.co.kr/news/view/1720927/%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90-%EC%97%B0%EB%A7%90-%ED%99%88%ED%8C%8C%ED%8B%B0-%EC%88%98%EC%9A%94-%EC%9E%A1%EB%8A%94%EB%8B%A4%ED%94%84-2026",
-      "image": "https://cdnimage.dailian.co.kr/news/202611/news_1795916833350_1720927_m_1.jpg",
-      "checked": "2026-12-08",
-      "source": "auto"
-    },
     {
       "brand": "롯데카드",
       "category": "결제수단",
@@ -93,7 +76,7 @@
     {
       "brand": "도미노피자",
       "category": "치킨·피자",
-      "title": "도미노피자, 12월 KT 멤버십 고객에 방문포장 50% 할인",
+      "title": "도미노피자, 12월 KT 고객 대상 방문포장 50% 할인",
       "benefit": "50% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -103,8 +86,8 @@
       "score": 50,
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "url": "https://www.etnews.com/20261201000052",
-      "image": "https://img.etnews.com/news/article/2026/12/01/news-p.v1.20261201.0db5ee597f2643cd96a26221cabc9270_P2.jpg",
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=75873",
+      "image": "https://cdn.newswhoplus.com/news/photo/202612/75873_116012_212.jpg",
       "checked": "2026-12-08",
       "source": "auto"
     },
