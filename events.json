@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T02:20+09:00",
-  "count": 6,
+  "updated": "2026-12-10T09:15+09:00",
+  "count": 8,
   "events": [
     {
       "brand": "컴포즈커피",
@@ -56,6 +56,23 @@
       "source": "auto"
     },
     {
+      "brand": "GS25",
+      "category": "편의점",
+      "title": "GS25, 겨울철 배달 수요 잡는다…퀵커머스 전용 할인 행사 진행",
+      "benefit": "10% 할인 (최대 3,000원)",
+      "how": "배달 주문",
+      "conditions": [
+        "12.1~12.31"
+      ],
+      "score": 10,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://www.mirae-biz.com/news/articleView.html?idxno=114054",
+      "image": "https://www.mirae-biz.com/news/photo/202612/114054_120196_124.jpg",
+      "checked": "2026-12-10",
+      "source": "auto"
+    },
+    {
       "brand": "도미노피자",
       "category": "치킨·피자",
       "title": "도미노피자, 12월 KT 고객 대상 방문포장 50% 할인",
@@ -104,6 +121,23 @@
       "end": "2027-01-03",
       "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339438",
       "image": "https://cdn.newstap.co.kr/news/photo/202612/339438_451182_5411.jpg",
+      "checked": "2026-12-10",
+      "source": "auto"
+    },
+    {
+      "brand": "SKT",
+      "category": "통신사",
+      "title": "SK텔레콤, 연말연시 로밍 이벤트…최대 100만원 혜택",
+      "benefit": "50% 할인",
+      "how": "조건 확인",
+      "conditions": [
+        "12.7~1.31"
+      ],
+      "score": 50,
+      "start": "2026-12-07",
+      "end": "2027-01-31",
+      "url": "https://www.newspim.com/news/view/20261207000540",
+      "image": "https://img.newspim.com/news/2026/12/07/2612071110551280_t1.jpg",
       "checked": "2026-12-10",
       "source": "auto"
     }
