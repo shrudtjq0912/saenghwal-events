@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T11:48+09:00",
-  "count": 10,
+  "updated": "2026-12-12T00:23+09:00",
+  "count": 9,
   "events": [
     {
       "brand": "컴포즈커피",
@@ -17,42 +17,7 @@
       "end": "2026-12-13",
       "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC-%EB%B0%B0%EB%8B%AC%EC%9D%98%EB%AF%BC%EC%A1%B1%EC%84%9C-%EB%94%94%EC%A6%88%EB%8B%88-%ED%98%91%EC%97%85-%EA%B5%BF%EC%A6%88-%EC%84%B8%ED%8A%B8-%ED%95%A0%EC%9D%B8-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%EC%A7%84%ED%96%89/ar-AA2izLLO",
       "image": null,
-      "checked": "2026-12-11",
-      "source": "auto"
-    },
-    {
-      "brand": "LG유플러스",
-      "category": "통신사",
-      "title": "LG유플러스, 14일부터 닷새간 '플러스 위크' 운영",
-      "benefit": "9,500원 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.11~12.18",
-        "1인 1회"
-      ],
-      "score": 38,
-      "start": "2026-12-11",
-      "end": "2026-12-18",
-      "url": "https://www.newspim.com/news/view/20261211000157",
-      "image": "https://img.newspim.com/news/2026/12/11/2612110852294090_t1.jpg",
-      "checked": "2026-12-11",
-      "source": "auto"
-    },
-    {
-      "brand": "LG유플러스",
-      "category": "통신사",
-      "title": "LGU+, 스타벅스 1+1·배민 치킨 할인 쿠폰 닷새간 푼다",
-      "benefit": "50% 할인 (1+1) (최대 4,000원)",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.10~12.18"
-      ],
-      "score": 16,
-      "start": "2026-12-10",
-      "end": "2026-12-18",
-      "url": "https://zdnet.co.kr/view/?no=20261211103227",
-      "image": "https://image.zdnet.co.kr/2026/12/11/7939c28944e055c202462132b62683d5.jpg",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "source": "auto"
     },
     {
@@ -70,26 +35,41 @@
       "end": "2026-12-20",
       "url": "https://www.yna.co.kr/view/AKR20261207041400030",
       "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207041400030_01_i_P4.jpg",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "source": "auto"
     },
     {
       "brand": "스타벅스",
       "category": "커피",
-      "title": "스타벅스, 네이버페이 QR 결제 도입",
+      "title": "스타벅스, 전 매장서 네이버페이 QR 결제 도입…31일까지 공동 이벤트",
       "benefit": "20% 할인 (최대 2,000원)",
       "how": "네이버페이 결제",
       "conditions": [
-        "12.10~12.31",
-        "3000원 이상 결제 시",
-        "1인 1회"
+        "12.11~12.31"
       ],
       "score": 8,
-      "start": "2026-12-10",
+      "start": "2026-12-11",
       "end": "2026-12-31",
-      "url": "https://news.tf.co.kr/read/economy/2399848.htm",
-      "image": "https://img.tf.co.kr/article/home/2026/12/11/20265981796948719.jpg",
-      "checked": "2026-12-11",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=888935",
+      "image": "https://cdn.gokorea.kr/news/photo/202612/888935_166733_625.jpg",
+      "checked": "2026-12-12",
+      "source": "auto"
+    },
+    {
+      "brand": "GS25",
+      "category": "편의점",
+      "title": "GS25, 겨울철 배달 수요 잡는다…퀵커머스 전용 할인 행사 진행",
+      "benefit": "10% 할인 (최대 3,000원)",
+      "how": "배달 주문",
+      "conditions": [
+        "12.1~12.31"
+      ],
+      "score": 10,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://www.mirae-biz.com/news/articleView.html?idxno=114054",
+      "image": "https://www.mirae-biz.com/news/photo/202612/114054_120196_124.jpg",
+      "checked": "2026-12-12",
       "source": "auto"
     },
     {
@@ -107,24 +87,7 @@
       "end": "2026-12-31",
       "url": "https://www.msn.com/ko-kr/news/other/%EB%8F%84%EB%AF%B8%EB%85%B8%ED%94%BC%EC%9E%90-12%EC%9B%94-kt-%EB%A9%A4%EB%B2%84%EC%8B%AD-%EA%B3%A0%EA%B0%9D%EC%97%90-%EB%B0%A9%EB%AC%B8%ED%8F%AC%EC%9E%A5-50-%ED%95%A0%EC%9D%B8/ar-AA2izOT7",
       "image": null,
-      "checked": "2026-12-11",
-      "source": "auto"
-    },
-    {
-      "brand": "네이버페이",
-      "category": "결제수단",
-      "title": "네이버페이, 스타벅스 QR 결제 지원…20% 할인·적립",
-      "benefit": "20% 할인",
-      "how": "네이버페이 결제",
-      "conditions": [
-        "12.10~12.31"
-      ],
-      "score": 20,
-      "start": "2026-12-10",
-      "end": "2026-12-31",
-      "url": "https://www.news1.kr/it-science/internet-platform/6383597",
-      "image": "https://i3n.news1.kr/system/photos/2026/12/11/8258787/high.jpg",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "source": "auto"
     },
     {
@@ -141,7 +104,24 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261130000810",
       "image": "https://img.newspim.com/news/2026/11/30/2611301254133220_t1.jpg",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
+      "source": "auto"
+    },
+    {
+      "brand": "LG유플러스",
+      "category": "통신사",
+      "title": "LG유플러스 유플투쁠 쿠폰 닷새 동안 받는다…14~18일 스타벅스·배민 등 53개 혜택",
+      "benefit": "2,026원 쿠폰",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.1~12.31"
+      ],
+      "score": 8,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497340",
+      "image": "https://cdn.specialtimes.co.kr/news/photo/202612/497340_479451_1859.jpg",
+      "checked": "2026-12-12",
       "source": "auto"
     },
     {
@@ -158,7 +138,7 @@
       "end": "2027-01-03",
       "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339438",
       "image": "https://cdn.newstap.co.kr/news/photo/202612/339438_451182_5411.jpg",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "source": "auto"
     },
     {
@@ -175,7 +155,7 @@
       "end": "2027-01-31",
       "url": "https://www.newspim.com/news/view/20261207000540",
       "image": "https://img.newspim.com/news/2026/12/07/2612071110551280_t1.jpg",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "source": "auto"
     }
   ]
