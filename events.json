@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-12T23:56+09:00",
-  "count": 7,
+  "updated": "2026-12-13T03:56+09:00",
+  "count": 8,
   "events": [
+    {
+      "brand": "컴포즈커피",
+      "category": "커피",
+      "title": "컴포즈커피, 배달의민족서 디즈니 협업 굿즈 세트 할인 프로모션 진행",
+      "benefit": "1,500원 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.1~12.13",
+        "앱 주문 시"
+      ],
+      "score": 6,
+      "start": "2026-12-01",
+      "end": "2026-12-13",
+      "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC-%EB%B0%B0%EB%8B%AC%EC%9D%98%EB%AF%BC%EC%A1%B1%EC%84%9C-%EB%94%94%EC%A6%88%EB%8B%88-%ED%98%91%EC%97%85-%EA%B5%BF%EC%A6%88-%EC%84%B8%ED%8A%B8-%ED%95%A0%EC%9D%B8-%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98-%EC%A7%84%ED%96%89/ar-AA2izLLO",
+      "image": null,
+      "checked": "2026-12-13",
+      "source": "auto"
+    },
     {
       "brand": "GS25",
       "category": "편의점",
@@ -17,7 +35,7 @@
       "end": "2026-12-20",
       "url": "https://www.yna.co.kr/view/AKR20261207041400030",
       "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207041400030_01_i_P4.jpg",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "source": "auto"
     },
     {
@@ -34,7 +52,7 @@
       "end": "2026-12-31",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=888935",
       "image": "https://cdn.gokorea.kr/news/photo/202612/888935_166733_625.jpg",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "source": "auto"
     },
     {
@@ -51,13 +69,13 @@
       "end": "2026-12-31",
       "url": "https://www.mirae-biz.com/news/articleView.html?idxno=114054",
       "image": "https://www.mirae-biz.com/news/photo/202612/114054_120196_124.jpg",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "source": "auto"
     },
     {
       "brand": "도미노피자",
       "category": "치킨·피자",
-      "title": "도미노피자, 12월 KT 고객 대상 방문포장 50% 할인",
+      "title": "도미노피자, 12월 KT 멤버십 고객에 방문포장 50% 할인",
       "benefit": "50% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -67,9 +85,9 @@
       "score": 50,
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=75873",
-      "image": "https://cdn.newswhoplus.com/news/photo/202612/75873_116012_212.jpg",
-      "checked": "2026-12-12",
+      "url": "https://www.msn.com/ko-kr/news/other/%EB%8F%84%EB%AF%B8%EB%85%B8%ED%94%BC%EC%9E%90-12%EC%9B%94-kt-%EB%A9%A4%EB%B2%84%EC%8B%AD-%EA%B3%A0%EA%B0%9D%EC%97%90-%EB%B0%A9%EB%AC%B8%ED%8F%AC%EC%9E%A5-50-%ED%95%A0%EC%9D%B8/ar-AA2izOT7",
+      "image": null,
+      "checked": "2026-12-13",
       "source": "auto"
     },
     {
@@ -86,7 +104,7 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261130000810",
       "image": "https://img.newspim.com/news/2026/11/30/2611301254133220_t1.jpg",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "source": "auto"
     },
     {
@@ -103,7 +121,7 @@
       "end": "2027-01-03",
       "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339438",
       "image": "https://cdn.newstap.co.kr/news/photo/202612/339438_451182_5411.jpg",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "source": "auto"
     },
     {
@@ -120,7 +138,7 @@
       "end": "2027-01-31",
       "url": "https://www.newspim.com/news/view/20261207000540",
       "image": "https://img.newspim.com/news/2026/12/07/2612071110551280_t1.jpg",
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "source": "auto"
     }
   ]
