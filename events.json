@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T03:56+09:00",
-  "count": 8,
+  "updated": "2026-12-13T10:23+09:00",
+  "count": 9,
   "events": [
     {
       "brand": "컴포즈커피",
@@ -69,6 +69,23 @@
       "end": "2026-12-31",
       "url": "https://www.mirae-biz.com/news/articleView.html?idxno=114054",
       "image": "https://www.mirae-biz.com/news/photo/202612/114054_120196_124.jpg",
+      "checked": "2026-12-13",
+      "source": "auto"
+    },
+    {
+      "brand": "세븐일레븐",
+      "category": "편의점",
+      "title": "세븐일레븐, 연말 맞아 글로벌 디저트 7종 할인",
+      "benefit": "20% 할인",
+      "how": "조건 확인",
+      "conditions": [
+        "12.12~12.31"
+      ],
+      "score": 20,
+      "start": "2026-12-12",
+      "end": "2026-12-31",
+      "url": "https://www.yna.co.kr/view/AKR20261213016500030",
+      "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213016500030_01_i_P4.jpg",
       "checked": "2026-12-13",
       "source": "auto"
     },
