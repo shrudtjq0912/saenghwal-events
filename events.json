@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:29+09:00",
+  "updated": "2026-12-15T05:00+09:00",
   "count": 9,
   "events": [
     {
@@ -16,8 +16,8 @@
       "start": "2026-12-07",
       "end": "2026-12-20",
       "url": "https://www.yna.co.kr/view/AKR20261207041400030",
-      "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207041400030_01_i_P4.jpg",
-      "checked": "2026-12-14",
+      "image": null,
+      "checked": "2026-12-15",
       "source": "auto"
     },
     {
@@ -34,7 +34,7 @@
       "end": "2026-12-30",
       "url": "http://www.popcornnews.net/news/articleView.html?idxno=143961",
       "image": "https://cdn.popcornnews.net/news/photo/202612/143961_171221_3018.jpg",
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "source": "auto"
     },
     {
@@ -51,7 +51,7 @@
       "end": "2026-12-31",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=888935",
       "image": "https://cdn.gokorea.kr/news/photo/202612/888935_166733_625.jpg",
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "source": "auto"
     },
     {
@@ -68,7 +68,7 @@
       "end": "2026-12-31",
       "url": "https://www.mirae-biz.com/news/articleView.html?idxno=114054",
       "image": "https://www.mirae-biz.com/news/photo/202612/114054_120196_124.jpg",
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "source": "auto"
     },
     {
@@ -86,13 +86,13 @@
       "end": "2026-12-31",
       "url": "https://www.fnnews.com/news/202612130827489301",
       "image": "https://image.fnnews.com/resource/media/image/2026/12/13/202612130827453532_e.jpg",
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "source": "auto"
     },
     {
       "brand": "도미노피자",
       "category": "치킨·피자",
-      "title": "도미노피자, 12월 KT 멤버십 고객에 방문포장 50% 할인",
+      "title": "도미노피자, 12월 KT 고객 대상 방문포장 50% 할인",
       "benefit": "50% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -102,9 +102,9 @@
       "score": 50,
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "url": "https://www.msn.com/ko-kr/news/other/%EB%8F%84%EB%AF%B8%EB%85%B8%ED%94%BC%EC%9E%90-12%EC%9B%94-kt-%EB%A9%A4%EB%B2%84%EC%8B%AD-%EA%B3%A0%EA%B0%9D%EC%97%90-%EB%B0%A9%EB%AC%B8%ED%8F%AC%EC%9E%A5-50-%ED%95%A0%EC%9D%B8/ar-AA2izOT7",
-      "image": null,
-      "checked": "2026-12-14",
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=75873",
+      "image": "https://cdn.newswhoplus.com/news/photo/202612/75873_116012_212.jpg",
+      "checked": "2026-12-15",
       "source": "auto"
     },
     {
@@ -121,7 +121,7 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261130000810",
       "image": "https://img.newspim.com/news/2026/11/30/2611301254133220_t1.jpg",
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "source": "auto"
     },
     {
@@ -138,7 +138,7 @@
       "end": "2027-01-03",
       "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339438",
       "image": "https://cdn.newstap.co.kr/news/photo/202612/339438_451182_5411.jpg",
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "source": "auto"
     },
     {
@@ -155,7 +155,7 @@
       "end": "2027-01-03",
       "url": "https://www.newspim.com/news/view/20261214001154",
       "image": "https://img.newspim.com/news/2026/12/14/2612141629319260_t1.jpg",
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "source": "auto"
     }
   ]
