@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T05:00+09:00",
-  "count": 9,
+  "updated": "2026-12-15T15:54+09:00",
+  "count": 11,
   "events": [
     {
       "brand": "GS25",
@@ -16,7 +16,7 @@
       "start": "2026-12-07",
       "end": "2026-12-20",
       "url": "https://www.yna.co.kr/view/AKR20261207041400030",
-      "image": null,
+      "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207041400030_01_i_P4.jpg",
       "checked": "2026-12-15",
       "source": "auto"
     },
@@ -74,25 +74,24 @@
     {
       "brand": "세븐일레븐",
       "category": "편의점",
-      "title": "세븐일레븐, 홈파티 시즌 맞아 인기 글로벌 디저트 7종 할인",
+      "title": "세븐일레븐, 연말 맞이 글로벌 디저트 7종 20% 할인",
       "benefit": "20% 할인",
       "how": "조건 확인",
       "conditions": [
-        "12.13~12.31",
-        "추첨 100명"
+        "12.13~12.31"
       ],
       "score": 20,
       "start": "2026-12-13",
       "end": "2026-12-31",
-      "url": "https://www.fnnews.com/news/202612130827489301",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/13/202612130827453532_e.jpg",
+      "url": "https://www.newspim.com/news/view/20261213000081",
+      "image": "https://img.newspim.com/news/2026/12/13/2612131523075980_t1.jpg",
       "checked": "2026-12-15",
       "source": "auto"
     },
     {
       "brand": "도미노피자",
       "category": "치킨·피자",
-      "title": "도미노피자, 12월 KT 고객 대상 방문포장 50% 할인",
+      "title": "도미노피자, 12월 KT 멤버십 고객에 방문포장 50% 할인",
       "benefit": "50% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -102,8 +101,8 @@
       "score": 50,
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=75873",
-      "image": "https://cdn.newswhoplus.com/news/photo/202612/75873_116012_212.jpg",
+      "url": "https://www.msn.com/ko-kr/news/other/%EB%8F%84%EB%AF%B8%EB%85%B8%ED%94%BC%EC%9E%90-12%EC%9B%94-kt-%EB%A9%A4%EB%B2%84%EC%8B%AD-%EA%B3%A0%EA%B0%9D%EC%97%90-%EB%B0%A9%EB%AC%B8%ED%8F%AC%EC%9E%A5-50-%ED%95%A0%EC%9D%B8/ar-AA2izOT7",
+      "image": null,
       "checked": "2026-12-15",
       "source": "auto"
     },
@@ -155,6 +154,40 @@
       "end": "2027-01-03",
       "url": "https://www.newspim.com/news/view/20261214001154",
       "image": "https://img.newspim.com/news/2026/12/14/2612141629319260_t1.jpg",
+      "checked": "2026-12-15",
+      "source": "auto"
+    },
+    {
+      "brand": "SKT",
+      "category": "통신사",
+      "title": "SK텔레콤, 연말연시 로밍 이벤트…최대 100만원 혜택",
+      "benefit": "50% 할인",
+      "how": "조건 확인",
+      "conditions": [
+        "12.7~1.31"
+      ],
+      "score": 50,
+      "start": "2026-12-07",
+      "end": "2027-01-31",
+      "url": "https://www.newspim.com/news/view/20261207000540",
+      "image": "https://img.newspim.com/news/2026/12/07/2612071110551280_t1.jpg",
+      "checked": "2026-12-15",
+      "source": "auto"
+    },
+    {
+      "brand": "하나카드",
+      "category": "결제수단",
+      "title": "하나카드, 새해맞이 트래블로그 이벤트…환전·해외결제 혜택 제공",
+      "benefit": "20% 적립",
+      "how": "하나카드 결제",
+      "conditions": [
+        "12.14~2.14"
+      ],
+      "score": 20,
+      "start": "2026-12-14",
+      "end": "2027-02-14",
+      "url": "https://www.newspim.com/news/view/20261215000867",
+      "image": "https://img.newspim.com/news/2026/12/15/2612151458232180_586_tc.jpg",
       "checked": "2026-12-15",
       "source": "auto"
     }
