@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T15:07+09:00",
-  "count": 12,
+  "updated": "2026-12-17T19:31+09:00",
+  "count": 10,
   "events": [
     {
       "brand": "GS25",
@@ -57,7 +57,7 @@
     {
       "brand": "스타벅스",
       "category": "커피",
-      "title": "스타벅스, 연말 홈카페 ‘스위트 딜라이츠’…푸드 최대 40% 할인",
+      "title": "스타벅스, 연말 홈카페 기획전 ‘스위트 딜라이츠’ 진행",
       "benefit": "최대 40% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -66,42 +66,8 @@
       "score": 40,
       "start": "2026-12-17",
       "end": "2026-12-31",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
-      "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
-      "checked": "2026-12-17",
-      "source": "auto"
-    },
-    {
-      "brand": "스타벅스",
-      "category": "커피",
-      "title": "스타벅스, 31일까지 푸드 기획전…17·18·21일 일부 상품 40% 할인",
-      "benefit": "40% 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.16~12.31"
-      ],
-      "score": 40,
-      "start": "2026-12-16",
-      "end": "2026-12-31",
-      "url": "https://www.kmaeil.com/news/articleView.html?idxno=662510",
-      "image": "https://cdn.kmaeil.com/news/photo/202612/662510_461287_2128.jpg",
-      "checked": "2026-12-17",
-      "source": "auto"
-    },
-    {
-      "brand": "GS25",
-      "category": "편의점",
-      "title": "GS25, 겨울철 배달 수요 잡는다…퀵커머스 전용 할인 행사 진행",
-      "benefit": "10% 할인 (최대 3,000원)",
-      "how": "매장 방문",
-      "conditions": [
-        "12.1~12.31"
-      ],
-      "score": 10,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "url": "https://www.mirae-biz.com/news/articleView.html?idxno=114054",
-      "image": "https://www.mirae-biz.com/news/photo/202612/114054_120196_124.jpg",
+      "url": "https://www.iworldtoday.com/news/articleView.html?idxno=426046",
+      "image": "https://cdn.iworldtoday.com/news/photo/202612/426046_236762_4954.jpg",
       "checked": "2026-12-17",
       "source": "auto"
     },
@@ -110,7 +76,7 @@
       "category": "편의점",
       "title": "세븐일레븐, 와인·위스키 173종 할인…최대 40%",
       "benefit": "최대 40% 할인",
-      "how": "조건 확인",
+      "how": "앱에서 주문",
       "conditions": [
         "12.16~12.31"
       ],
@@ -197,7 +163,7 @@
       "category": "배달",
       "title": "쿠팡이츠, 와우회원 외식 할인…내년 1월 3일까지 최대 1만원",
       "benefit": "3,000원 할인",
-      "how": "배달 주문",
+      "how": "앱에서 주문",
       "conditions": [
         "12.14~1.3"
       ],
