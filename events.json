@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:31+09:00",
+  "updated": "2026-12-18T00:56+09:00",
   "count": 10,
   "events": [
     {
@@ -17,24 +17,7 @@
       "end": "2026-12-20",
       "url": "https://www.yna.co.kr/view/AKR20261207041400030",
       "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207041400030_01_i_P4.jpg",
-      "checked": "2026-12-17",
-      "source": "auto"
-    },
-    {
-      "brand": "버거킹",
-      "category": "버거",
-      "title": "버거킹, 겨울 디저트 신제품 출시…올데이스낵 가격 혜택 확대",
-      "benefit": "3,900원 할인",
-      "how": "매장 방문",
-      "conditions": [
-        "12.16~12.20"
-      ],
-      "score": 16,
-      "start": "2026-12-16",
-      "end": "2026-12-20",
-      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91587",
-      "image": "https://cdn.industrynews.co.kr/news/photo/202612/91587_113872_2924.jpg",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "source": "auto"
     },
     {
@@ -51,13 +34,13 @@
       "end": "2026-12-30",
       "url": "http://www.popcornnews.net/news/articleView.html?idxno=143961",
       "image": "https://cdn.popcornnews.net/news/photo/202612/143961_171221_3018.jpg",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "source": "auto"
     },
     {
       "brand": "스타벅스",
       "category": "커피",
-      "title": "스타벅스, 연말 홈카페 기획전 ‘스위트 딜라이츠’ 진행",
+      "title": "스타벅스, 연말 홈카페 기획전…홀케이크 등 최대 40% 할인",
       "benefit": "최대 40% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -66,9 +49,26 @@
       "score": 40,
       "start": "2026-12-17",
       "end": "2026-12-31",
-      "url": "https://www.iworldtoday.com/news/articleView.html?idxno=426046",
-      "image": "https://cdn.iworldtoday.com/news/photo/202612/426046_236762_4954.jpg",
-      "checked": "2026-12-17",
+      "url": "https://theggnews.com/ko-kr/articles/28959",
+      "image": null,
+      "checked": "2026-12-18",
+      "source": "auto"
+    },
+    {
+      "brand": "GS25",
+      "category": "편의점",
+      "title": "GS25, 겨울철 배달 수요 잡는다…퀵커머스 전용 할인 행사 진행",
+      "benefit": "10% 할인 (최대 3,000원)",
+      "how": "매장 방문",
+      "conditions": [
+        "12.1~12.31"
+      ],
+      "score": 10,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://www.mirae-biz.com/news/articleView.html?idxno=114054",
+      "image": "https://www.mirae-biz.com/news/photo/202612/114054_120196_124.jpg",
+      "checked": "2026-12-18",
       "source": "auto"
     },
     {
@@ -76,7 +76,7 @@
       "category": "편의점",
       "title": "세븐일레븐, 와인·위스키 173종 할인…최대 40%",
       "benefit": "최대 40% 할인",
-      "how": "앱에서 주문",
+      "how": "조건 확인",
       "conditions": [
         "12.16~12.31"
       ],
@@ -85,7 +85,7 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261216000226",
       "image": "https://img.newspim.com/news/2026/12/16/2612160903297430_t1.jpg",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "source": "auto"
     },
     {
@@ -103,7 +103,7 @@
       "end": "2026-12-31",
       "url": "https://www.fnnews.com/news/202612130827489301",
       "image": "https://image.fnnews.com/resource/media/image/2026/12/13/202612130827453532_e.jpg",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "source": "auto"
     },
     {
@@ -121,7 +121,7 @@
       "end": "2026-12-31",
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307392",
       "image": "https://cdn.financialpost.co.kr/news/photo/202612/307392_415398_2719.jpg",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "source": "auto"
     },
     {
@@ -138,7 +138,7 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261130000810",
       "image": "https://img.newspim.com/news/2026/11/30/2611301254133220_t1.jpg",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "source": "auto"
     },
     {
@@ -155,7 +155,7 @@
       "end": "2027-01-03",
       "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339438",
       "image": "https://cdn.newstap.co.kr/news/photo/202612/339438_451182_5411.jpg",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "source": "auto"
     },
     {
@@ -163,7 +163,7 @@
       "category": "배달",
       "title": "쿠팡이츠, 와우회원 외식 할인…내년 1월 3일까지 최대 1만원",
       "benefit": "3,000원 할인",
-      "how": "앱에서 주문",
+      "how": "배달 주문",
       "conditions": [
         "12.14~1.3"
       ],
@@ -172,7 +172,7 @@
       "end": "2027-01-03",
       "url": "https://www.newspim.com/news/view/20261214001154",
       "image": "https://img.newspim.com/news/2026/12/14/2612141629319260_t1.jpg",
-      "checked": "2026-12-17",
+      "checked": "2026-12-18",
       "source": "auto"
     }
   ]
