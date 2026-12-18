@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:37+09:00",
+  "updated": "2026-12-18T19:02+09:00",
   "count": 12,
   "events": [
     {
@@ -40,17 +40,17 @@
     {
       "brand": "네이버페이",
       "category": "결제수단",
-      "title": "네이버페이, 연말 케이크 할인·포인트 적립 행사",
-      "benefit": "30% 할인",
+      "title": "네이버페이, 연말 맞아 케이크 최대 40% 할인 혜택",
+      "benefit": "최대 40% 할인",
       "how": "네이버페이 결제",
       "conditions": [
         "12.18~12.27"
       ],
-      "score": 30,
+      "score": 40,
       "start": "2026-12-18",
       "end": "2026-12-27",
-      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1456129",
-      "image": null,
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330583",
+      "image": "https://cdn.pointdaily.co.kr/news/photo/202612/330583_328057_1551.jpg",
       "checked": "2026-12-18",
       "source": "auto"
     },
