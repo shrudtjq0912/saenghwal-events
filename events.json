@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T19:02+09:00",
-  "count": 12,
+  "updated": "2026-12-19T00:54+09:00",
+  "count": 11,
   "events": [
     {
       "brand": "GS25",
@@ -17,7 +17,7 @@
       "end": "2026-12-20",
       "url": "https://www.yna.co.kr/view/AKR20261207041400030",
       "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207041400030_01_i_P4.jpg",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "source": "auto"
     },
     {
@@ -34,7 +34,7 @@
       "end": "2026-12-20",
       "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91587",
       "image": "https://cdn.industrynews.co.kr/news/photo/202612/91587_113872_2924.jpg",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "source": "auto"
     },
     {
@@ -51,7 +51,7 @@
       "end": "2026-12-27",
       "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330583",
       "image": "https://cdn.pointdaily.co.kr/news/photo/202612/330583_328057_1551.jpg",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "source": "auto"
     },
     {
@@ -68,7 +68,7 @@
       "end": "2026-12-30",
       "url": "http://www.popcornnews.net/news/articleView.html?idxno=143961",
       "image": "https://cdn.popcornnews.net/news/photo/202612/143961_171221_3018.jpg",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "source": "auto"
     },
     {
@@ -84,8 +84,8 @@
       "start": "2026-12-17",
       "end": "2026-12-31",
       "url": "https://theggnews.com/ko-kr/articles/28959",
-      "image": "https://cdn.theggnews.com/w1200/q100/f_jpg/article-images/2026-12-17/dafcb6c9-fd6d-485d-a033-481430ec3126.jpg",
-      "checked": "2026-12-18",
+      "image": null,
+      "checked": "2026-12-19",
       "source": "auto"
     },
     {
@@ -102,7 +102,7 @@
       "end": "2026-12-31",
       "url": "https://news.jkn.co.kr/post/1170181",
       "image": null,
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "source": "auto"
     },
     {
@@ -120,25 +120,25 @@
       "end": "2026-12-31",
       "url": "https://www.fnnews.com/news/202612130827489301",
       "image": "https://image.fnnews.com/resource/media/image/2026/12/13/202612130827453532_e.jpg",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "source": "auto"
     },
     {
       "brand": "bhc",
       "category": "치킨·피자",
-      "title": "bhc, 연말 감사제 진행…신메뉴 투표·할인 혜택",
+      "title": "bhc, '2026 연말 감사제' 진행... 신메뉴 투표하면 쿠폰 준다",
       "benefit": "5,000원 할인",
       "how": "앱에서 주문",
       "conditions": [
-        "12.17~12.31",
+        "12.18~12.31",
         "추첨 2026명"
       ],
       "score": 20,
-      "start": "2026-12-17",
+      "start": "2026-12-18",
       "end": "2026-12-31",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307392",
-      "image": "https://cdn.financialpost.co.kr/news/photo/202612/307392_415398_2719.jpg",
-      "checked": "2026-12-18",
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200258",
+      "image": "https://cdn.ggilbo.com/news/photo/202612/1200258_1053852_3512.jpg",
+      "checked": "2026-12-19",
       "source": "auto"
     },
     {
@@ -155,7 +155,7 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261130000810",
       "image": "https://img.newspim.com/news/2026/11/30/2611301254133220_t1.jpg",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "source": "auto"
     },
     {
@@ -172,7 +172,7 @@
       "end": "2027-01-03",
       "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339438",
       "image": "https://cdn.newstap.co.kr/news/photo/202612/339438_451182_5411.jpg",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "source": "auto"
     },
     {
@@ -189,24 +189,7 @@
       "end": "2027-01-03",
       "url": "https://www.newspim.com/news/view/20261214001154",
       "image": "https://img.newspim.com/news/2026/12/14/2612141629319260_t1.jpg",
-      "checked": "2026-12-18",
-      "source": "auto"
-    },
-    {
-      "brand": "NH농협카드",
-      "category": "결제수단",
-      "title": "NH농협카드, 유니온페이 해외 결제 고객 10% 할인",
-      "benefit": "10% 할인",
-      "how": "NH농협카드 결제",
-      "conditions": [
-        "12.17~3.15"
-      ],
-      "score": 10,
-      "start": "2026-12-17",
-      "end": "2027-03-15",
-      "url": "https://www.srtimes.kr/news/articleView.html?idxno=220712",
-      "image": "https://cdn.srtimes.kr/news/photo/202612/220712_225820_5337.jpg",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "source": "auto"
     }
   ]
