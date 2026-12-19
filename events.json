@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T14:28+09:00",
-  "count": 12,
+  "updated": "2026-12-19T18:38+09:00",
+  "count": 13,
   "events": [
     {
       "brand": "GS25",
@@ -21,16 +21,33 @@
       "source": "auto"
     },
     {
+      "brand": "버거킹",
+      "category": "버거",
+      "title": "버거킹, 겨울 디저트 신제품 출시…올데이스낵 가격 혜택 확대",
+      "benefit": "3,900원 할인",
+      "how": "매장 방문",
+      "conditions": [
+        "12.16~12.20"
+      ],
+      "score": 16,
+      "start": "2026-12-16",
+      "end": "2026-12-20",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91587",
+      "image": "https://cdn.industrynews.co.kr/news/photo/202612/91587_113872_2924.jpg",
+      "checked": "2026-12-19",
+      "source": "auto"
+    },
+    {
       "brand": "네이버페이",
       "category": "결제수단",
       "title": "네이버페이, 연말 결제 혜택 확대…케이크부터 교통카드까지",
       "benefit": "30% 할인 (최대 3,000원)",
       "how": "네이버페이 결제",
       "conditions": [
-        "12.18~12.27"
+        "12.19~12.27"
       ],
       "score": 12,
-      "start": "2026-12-18",
+      "start": "2026-12-19",
       "end": "2026-12-27",
       "url": "https://www.dailian.co.kr/news/view/1729341/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-%EC%97%B0%EB%A7%90-%EA%B2%B0%EC%A0%9C-%ED%98%9C%ED%83%9D-%ED%99%95%EB%8C%80%EC%BC%80%EC%9D%B4%ED%81%AC-2026",
       "image": "https://cdnimage.dailian.co.kr/news/202612/news_1797587553508_1729341_m_1.png",
@@ -67,7 +84,7 @@
       "start": "2026-12-17",
       "end": "2026-12-31",
       "url": "https://theggnews.com/ko-kr/articles/28959",
-      "image": "https://cdn.theggnews.com/w1200/q100/f_jpg/article-images/2026-12-17/dafcb6c9-fd6d-485d-a033-481430ec3126.jpg",
+      "image": null,
       "checked": "2026-12-19",
       "source": "auto"
     },
@@ -193,19 +210,19 @@
       "source": "auto"
     },
     {
-      "brand": "SKT",
-      "category": "통신사",
-      "title": "SK텔레콤, 연말연시 로밍 이벤트…최대 100만원 혜택",
-      "benefit": "50% 할인",
-      "how": "조건 확인",
+      "brand": "하나카드",
+      "category": "결제수단",
+      "title": "하나카드, 새해맞이 트래블로그 이벤트…환전·해외결제 혜택 제공",
+      "benefit": "20% 적립",
+      "how": "하나카드 결제",
       "conditions": [
-        "12.7~1.31"
+        "12.15~2.14"
       ],
-      "score": 50,
-      "start": "2026-12-07",
-      "end": "2027-01-31",
-      "url": "https://www.newspim.com/news/view/20261207000540",
-      "image": "https://img.newspim.com/news/2026/12/07/2612071110551280_t1.jpg",
+      "score": 20,
+      "start": "2026-12-15",
+      "end": "2027-02-14",
+      "url": "https://www.newspim.com/news/view/20261215000867",
+      "image": "https://img.newspim.com/news/2026/12/15/2612151458232180_586_tc.jpg",
       "checked": "2026-12-19",
       "source": "auto"
     }
