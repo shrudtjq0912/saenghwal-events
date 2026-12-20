@@ -1,23 +1,22 @@
 {
-  "updated": "2026-12-20T18:45+09:00",
-  "count": 10,
+  "updated": "2026-12-21T00:22+09:00",
+  "count": 11,
   "events": [
     {
-      "brand": "GS25",
-      "category": "편의점",
-      "title": "GS25, FC서울 우승 기념품 할인…한정판 상품도 출시",
-      "benefit": "20% 할인",
-      "how": "GS페이 결제",
+      "brand": "네이버페이",
+      "category": "결제수단",
+      "title": "네이버페이, 연말 결제 혜택 확대…케이크부터 교통카드까지",
+      "benefit": "30% 할인 (최대 3,000원)",
+      "how": "네이버페이 결제",
       "conditions": [
-        "12.7~12.20",
-        "GS페이 결제 시"
+        "12.19~12.27"
       ],
-      "score": 20,
-      "start": "2026-12-07",
-      "end": "2026-12-20",
-      "url": "https://www.yna.co.kr/view/AKR20261207041400030",
-      "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207041400030_01_i_P4.jpg",
-      "checked": "2026-12-20",
+      "score": 12,
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "url": "https://www.dailian.co.kr/news/view/1729341/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-%EC%97%B0%EB%A7%90-%EA%B2%B0%EC%A0%9C-%ED%98%9C%ED%83%9D-%ED%99%95%EB%8C%80%EC%BC%80%EC%9D%B4%ED%81%AC-2026",
+      "image": "https://cdnimage.dailian.co.kr/news/202612/news_1797587553508_1729341_m_1.png",
+      "checked": "2026-12-21",
       "source": "auto"
     },
     {
@@ -34,7 +33,7 @@
       "end": "2026-12-30",
       "url": "http://www.popcornnews.net/news/articleView.html?idxno=143961",
       "image": "https://cdn.popcornnews.net/news/photo/202612/143961_171221_3018.jpg",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "source": "auto"
     },
     {
@@ -51,7 +50,7 @@
       "end": "2026-12-31",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
       "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "source": "auto"
     },
     {
@@ -68,7 +67,7 @@
       "end": "2026-12-31",
       "url": "https://news.jkn.co.kr/post/1170181",
       "image": null,
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "source": "auto"
     },
     {
@@ -86,7 +85,7 @@
       "end": "2026-12-31",
       "url": "https://www.fnnews.com/news/202612130827489301",
       "image": "https://image.fnnews.com/resource/media/image/2026/12/13/202612130827453532_e.jpg",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "source": "auto"
     },
     {
@@ -104,7 +103,25 @@
       "end": "2026-12-31",
       "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200258",
       "image": "https://cdn.ggilbo.com/news/photo/202612/1200258_1053852_3512.jpg",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
+      "source": "auto"
+    },
+    {
+      "brand": "쿠팡이츠",
+      "category": "배달",
+      "title": "쿠팡이츠, 노브랜드 156곳 입점…첫 주문 최대 5000원 할인",
+      "benefit": "5,000원 할인",
+      "how": "매장 방문",
+      "conditions": [
+        "12.17~12.31",
+        "5000원 이상 주문 시"
+      ],
+      "score": 20,
+      "start": "2026-12-17",
+      "end": "2026-12-31",
+      "url": "https://www.newspim.com/news/view/20261217000148",
+      "image": "https://img.newspim.com/news/2026/12/17/2612170844072340_t1.jpg",
+      "checked": "2026-12-21",
       "source": "auto"
     },
     {
@@ -121,7 +138,7 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261130000810",
       "image": "https://img.newspim.com/news/2026/11/30/2611301254133220_t1.jpg",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "source": "auto"
     },
     {
@@ -138,7 +155,7 @@
       "end": "2027-01-03",
       "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339438",
       "image": "https://cdn.newstap.co.kr/news/photo/202612/339438_451182_5411.jpg",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "source": "auto"
     },
     {
@@ -155,7 +172,7 @@
       "end": "2027-01-03",
       "url": "https://www.newspim.com/news/view/20261214001154",
       "image": "https://img.newspim.com/news/2026/12/14/2612141629319260_t1.jpg",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "source": "auto"
     },
     {
@@ -172,7 +189,7 @@
       "end": "2027-01-13",
       "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
       "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012521_67426_3147.png",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "source": "auto"
     }
   ]
