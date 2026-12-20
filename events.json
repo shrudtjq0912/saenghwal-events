@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T14:17+09:00",
-  "count": 12,
+  "updated": "2026-12-20T18:45+09:00",
+  "count": 10,
   "events": [
     {
       "brand": "GS25",
@@ -17,40 +17,6 @@
       "end": "2026-12-20",
       "url": "https://www.yna.co.kr/view/AKR20261207041400030",
       "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207041400030_01_i_P4.jpg",
-      "checked": "2026-12-20",
-      "source": "auto"
-    },
-    {
-      "brand": "버거킹",
-      "category": "버거",
-      "title": "버거킹, 겨울 디저트 신제품 출시…올데이스낵 가격 혜택 확대",
-      "benefit": "3,900원 할인",
-      "how": "매장 방문",
-      "conditions": [
-        "12.16~12.20"
-      ],
-      "score": 16,
-      "start": "2026-12-16",
-      "end": "2026-12-20",
-      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91587",
-      "image": "https://cdn.industrynews.co.kr/news/photo/202612/91587_113872_2924.jpg",
-      "checked": "2026-12-20",
-      "source": "auto"
-    },
-    {
-      "brand": "네이버페이",
-      "category": "결제수단",
-      "title": "네이버페이, 연말 결제 혜택 확대…케이크부터 교통카드까지",
-      "benefit": "30% 할인 (최대 3,000원)",
-      "how": "네이버페이 결제",
-      "conditions": [
-        "12.19~12.27"
-      ],
-      "score": 12,
-      "start": "2026-12-19",
-      "end": "2026-12-27",
-      "url": "https://www.dailian.co.kr/news/view/1729341/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-%EC%97%B0%EB%A7%90-%EA%B2%B0%EC%A0%9C-%ED%98%9C%ED%83%9D-%ED%99%95%EB%8C%80%EC%BC%80%EC%9D%B4%ED%81%AC-2026",
-      "image": "https://cdnimage.dailian.co.kr/news/202612/news_1797587553508_1729341_m_1.png",
       "checked": "2026-12-20",
       "source": "auto"
     },
