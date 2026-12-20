@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T00:06+09:00",
-  "count": 11,
+  "updated": "2026-12-20T14:17+09:00",
+  "count": 12,
   "events": [
     {
       "brand": "GS25",
@@ -17,6 +17,23 @@
       "end": "2026-12-20",
       "url": "https://www.yna.co.kr/view/AKR20261207041400030",
       "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207041400030_01_i_P4.jpg",
+      "checked": "2026-12-20",
+      "source": "auto"
+    },
+    {
+      "brand": "버거킹",
+      "category": "버거",
+      "title": "버거킹, 겨울 디저트 신제품 출시…올데이스낵 가격 혜택 확대",
+      "benefit": "3,900원 할인",
+      "how": "매장 방문",
+      "conditions": [
+        "12.16~12.20"
+      ],
+      "score": 16,
+      "start": "2026-12-16",
+      "end": "2026-12-20",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91587",
+      "image": "https://cdn.industrynews.co.kr/news/photo/202612/91587_113872_2924.jpg",
       "checked": "2026-12-20",
       "source": "auto"
     },
@@ -57,7 +74,7 @@
     {
       "brand": "스타벅스",
       "category": "커피",
-      "title": "스타벅스, 연말 홈카페 기획전…홀케이크 등 최대 40% 할인",
+      "title": "스타벅스, 연말 홈카페 ‘스위트 딜라이츠’…푸드 최대 40% 할인",
       "benefit": "최대 40% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -66,8 +83,8 @@
       "score": 40,
       "start": "2026-12-17",
       "end": "2026-12-31",
-      "url": "https://theggnews.com/ko-kr/articles/28959",
-      "image": null,
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
+      "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
       "checked": "2026-12-20",
       "source": "auto"
     },
