@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T20:11+09:00",
-  "count": 13,
+  "updated": "2026-12-22T04:17+09:00",
+  "count": 10,
   "events": [
     {
       "brand": "도미노피자",
@@ -18,7 +18,7 @@
       "end": "2026-12-23",
       "url": "https://www.newswhoplus.com/news/articleView.html?idxno=77613",
       "image": "https://cdn.newswhoplus.com/news/photo/202612/77613_118470_345.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "source": "auto"
     },
     {
@@ -33,9 +33,9 @@
       "score": 40,
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "url": "https://www.news1.kr/industry/distribution/6393051",
-      "image": "https://i3n.news1.kr/system/photos/2026/12/21/8272868/high.jpg",
-      "checked": "2026-12-21",
+      "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553800555",
+      "image": "https://cdn.sportalkorea.com/news/photo/202612/2025052909553800555_2930524_1797808503.jpg",
+      "checked": "2026-12-22",
       "source": "auto"
     },
     {
@@ -52,7 +52,7 @@
       "end": "2026-12-30",
       "url": "http://www.popcornnews.net/news/articleView.html?idxno=143961",
       "image": "https://cdn.popcornnews.net/news/photo/202612/143961_171221_3018.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "source": "auto"
     },
     {
@@ -68,26 +68,8 @@
       "start": "2026-12-17",
       "end": "2026-12-31",
       "url": "https://theggnews.com/ko-kr/articles/28959",
-      "image": null,
-      "checked": "2026-12-21",
-      "source": "auto"
-    },
-    {
-      "brand": "세븐일레븐",
-      "category": "편의점",
-      "title": "세븐일레븐, 홈파티 시즌 맞아 인기 글로벌 디저트 7종 할인",
-      "benefit": "20% 할인",
-      "how": "조건 확인",
-      "conditions": [
-        "12.13~12.31",
-        "추첨 100명"
-      ],
-      "score": 20,
-      "start": "2026-12-13",
-      "end": "2026-12-31",
-      "url": "https://www.fnnews.com/news/202612130827489301",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/13/202612130827453532_e.jpg",
-      "checked": "2026-12-21",
+      "image": "https://cdn.theggnews.com/w1200/q100/f_jpg/article-images/2026-12-17/dafcb6c9-fd6d-485d-a033-481430ec3126.jpg",
+      "checked": "2026-12-22",
       "source": "auto"
     },
     {
@@ -104,24 +86,7 @@
       "end": "2026-12-31",
       "url": "https://news.jkn.co.kr/post/1170181",
       "image": null,
-      "checked": "2026-12-21",
-      "source": "auto"
-    },
-    {
-      "brand": "SKT",
-      "category": "통신사",
-      "title": "SK텔레콤, 연말 T멤버십 할인·로밍 이벤트…케이크 40% 할인",
-      "benefit": "40% 할인",
-      "how": "조건 확인",
-      "conditions": [
-        "12.20~12.31"
-      ],
-      "score": 40,
-      "start": "2026-12-20",
-      "end": "2026-12-31",
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307511",
-      "image": "https://cdn.newsquest.co.kr/news/photo/202612/307511_209008_1313.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "source": "auto"
     },
     {
@@ -138,24 +103,7 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261221000209",
       "image": "https://img.newspim.com/news/2026/12/21/2612210936056240_t1.jpg",
-      "checked": "2026-12-21",
-      "source": "auto"
-    },
-    {
-      "brand": "KT",
-      "category": "통신사",
-      "title": "KT, 연말 멤버십 혜택 강화…베이커리·외식 최대 50% 할인",
-      "benefit": "최대 50% 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.1~12.31"
-      ],
-      "score": 50,
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "url": "https://www.newspim.com/news/view/20261130000810",
-      "image": "https://img.newspim.com/news/2026/11/30/2611301254133220_t1.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "source": "auto"
     },
     {
@@ -172,7 +120,7 @@
       "end": "2027-01-03",
       "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339438",
       "image": "https://cdn.newstap.co.kr/news/photo/202612/339438_451182_5411.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "source": "auto"
     },
     {
@@ -189,7 +137,7 @@
       "end": "2027-01-05",
       "url": "https://www.wikitree.co.kr/articles/1185048",
       "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/21/202612211442073560.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "source": "auto"
     },
     {
@@ -206,7 +154,7 @@
       "end": "2027-01-10",
       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500647",
       "image": "https://cdn.specialtimes.co.kr/news/photo/202612/500647_481284_91.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "source": "auto"
     },
     {
@@ -223,7 +171,7 @@
       "end": "2027-01-13",
       "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
       "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012521_67426_3147.png",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "source": "auto"
     }
   ]
