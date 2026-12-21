@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T14:53+09:00",
-  "count": 9,
+  "updated": "2026-12-21T20:11+09:00",
+  "count": 13,
   "events": [
     {
       "brand": "도미노피자",
@@ -28,13 +28,13 @@
       "benefit": "최대 40% 할인",
       "how": "앱에서 주문",
       "conditions": [
-        "12.20~12.27"
+        "12.21~12.27"
       ],
       "score": 40,
-      "start": "2026-12-20",
+      "start": "2026-12-21",
       "end": "2026-12-27",
-      "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553800555",
-      "image": "https://cdn.sportalkorea.com/news/photo/202612/2025052909553800555_2930524_1797808503.jpg",
+      "url": "https://www.news1.kr/industry/distribution/6393051",
+      "image": "https://i3n.news1.kr/system/photos/2026/12/21/8272868/high.jpg",
       "checked": "2026-12-21",
       "source": "auto"
     },
@@ -108,20 +108,53 @@
       "source": "auto"
     },
     {
-      "brand": "bhc",
-      "category": "치킨·피자",
-      "title": "bhc, '2026 연말 감사제' 진행... 신메뉴 투표하면 쿠폰 준다",
-      "benefit": "5,000원 할인",
+      "brand": "SKT",
+      "category": "통신사",
+      "title": "SK텔레콤, 연말 T멤버십 할인·로밍 이벤트…케이크 40% 할인",
+      "benefit": "40% 할인",
+      "how": "조건 확인",
+      "conditions": [
+        "12.20~12.31"
+      ],
+      "score": 40,
+      "start": "2026-12-20",
+      "end": "2026-12-31",
+      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307511",
+      "image": "https://cdn.newsquest.co.kr/news/photo/202612/307511_209008_1313.jpg",
+      "checked": "2026-12-21",
+      "source": "auto"
+    },
+    {
+      "brand": "SKT",
+      "category": "통신사",
+      "title": "SKT, 연말 맞아 외식 최대 50% 할인…해외 로밍 혜택도 확대",
+      "benefit": "최대 50% 할인",
+      "how": "조건 확인",
+      "conditions": [
+        "12.21~12.31"
+      ],
+      "score": 50,
+      "start": "2026-12-21",
+      "end": "2026-12-31",
+      "url": "https://www.newspim.com/news/view/20261221000209",
+      "image": "https://img.newspim.com/news/2026/12/21/2612210936056240_t1.jpg",
+      "checked": "2026-12-21",
+      "source": "auto"
+    },
+    {
+      "brand": "KT",
+      "category": "통신사",
+      "title": "KT, 연말 멤버십 혜택 강화…베이커리·외식 최대 50% 할인",
+      "benefit": "최대 50% 할인",
       "how": "앱에서 주문",
       "conditions": [
-        "12.18~12.31",
-        "추첨 2026명"
+        "12.1~12.31"
       ],
-      "score": 20,
-      "start": "2026-12-18",
+      "score": 50,
+      "start": "2026-12-01",
       "end": "2026-12-31",
-      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200258",
-      "image": "https://cdn.ggilbo.com/news/photo/202612/1200258_1053852_3512.jpg",
+      "url": "https://www.newspim.com/news/view/20261130000810",
+      "image": "https://img.newspim.com/news/2026/11/30/2611301254133220_t1.jpg",
       "checked": "2026-12-21",
       "source": "auto"
     },
@@ -139,6 +172,40 @@
       "end": "2027-01-03",
       "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339438",
       "image": "https://cdn.newstap.co.kr/news/photo/202612/339438_451182_5411.jpg",
+      "checked": "2026-12-21",
+      "source": "auto"
+    },
+    {
+      "brand": "버거킹",
+      "category": "버거",
+      "title": "버거킹 햄버거 2개 6000원 행사 메뉴",
+      "benefit": "7,000원 할인",
+      "how": "매장 방문",
+      "conditions": [
+        "12.21~1.5"
+      ],
+      "score": 28,
+      "start": "2026-12-21",
+      "end": "2027-01-05",
+      "url": "https://www.wikitree.co.kr/articles/1185048",
+      "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/21/202612211442073560.jpg",
+      "checked": "2026-12-21",
+      "source": "auto"
+    },
+    {
+      "brand": "LG유플러스",
+      "category": "통신사",
+      "title": "LG유플러스·쑥쑥찰칵, 1월 10일까지 20% 할인·무료 요금제 이벤트",
+      "benefit": "20% 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.21~1.10"
+      ],
+      "score": 20,
+      "start": "2026-12-21",
+      "end": "2027-01-10",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500647",
+      "image": "https://cdn.specialtimes.co.kr/news/photo/202612/500647_481284_91.jpg",
       "checked": "2026-12-21",
       "source": "auto"
     },
