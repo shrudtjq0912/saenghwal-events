@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T04:17+09:00",
-  "count": 10,
+  "updated": "2026-12-22T15:52+09:00",
+  "count": 12,
   "events": [
     {
       "brand": "도미노피자",
@@ -73,6 +73,23 @@
       "source": "auto"
     },
     {
+      "brand": "스타벅스",
+      "category": "커피",
+      "title": "스타벅스, 전 매장서 네이버페이 QR 결제 도입…31일까지 공동 이벤트",
+      "benefit": "20% 할인 (최대 2,000원)",
+      "how": "네이버페이 결제",
+      "conditions": [
+        "12.11~12.31"
+      ],
+      "score": 8,
+      "start": "2026-12-11",
+      "end": "2026-12-31",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=888935",
+      "image": "https://cdn.gokorea.kr/news/photo/202612/888935_166733_625.jpg",
+      "checked": "2026-12-22",
+      "source": "auto"
+    },
+    {
       "brand": "세븐일레븐",
       "category": "편의점",
       "title": "세븐일레븐 와인·위스키 173종 할인…최대 40% 적용",
@@ -85,6 +102,23 @@
       "start": "2026-12-16",
       "end": "2026-12-31",
       "url": "https://news.jkn.co.kr/post/1170181",
+      "image": null,
+      "checked": "2026-12-22",
+      "source": "auto"
+    },
+    {
+      "brand": "세븐일레븐",
+      "category": "편의점",
+      "title": "세븐일레븐, 홈파티 시즌 맞아 인기 글로벌 디저트 7종 할인",
+      "benefit": "20% 할인",
+      "how": "조건 확인",
+      "conditions": [
+        "12.13~12.31"
+      ],
+      "score": 20,
+      "start": "2026-12-13",
+      "end": "2026-12-31",
+      "url": "https://www.msn.com/ko-kr/money/topstories/%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90-%ED%99%88%ED%8C%8C%ED%8B%B0-%EC%8B%9C%EC%A6%8C-%EB%A7%9E%EC%95%84-%EC%9D%B8%EA%B8%B0-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%94%94%EC%A0%80%ED%8A%B8-7%EC%A2%85-%ED%95%A0%EC%9D%B8/ar-AA2jqm78",
       "image": null,
       "checked": "2026-12-22",
       "source": "auto"
