@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T19:46+09:00",
-  "count": 13,
+  "updated": "2026-12-23T02:01+09:00",
+  "count": 11,
   "events": [
     {
       "brand": "도미노피자",
@@ -18,24 +18,7 @@
       "end": "2026-12-23",
       "url": "https://www.newswhoplus.com/news/articleView.html?idxno=77613",
       "image": "https://cdn.newswhoplus.com/news/photo/202612/77613_118470_345.jpg",
-      "checked": "2026-12-22",
-      "source": "auto"
-    },
-    {
-      "brand": "이디야",
-      "category": "커피",
-      "title": "이디야커피·코웨이·CJ제일제당, 소비자 접점 확대… 떡 간식·렌탈 반값·햇반 부스",
-      "benefit": "50% 할인",
-      "how": "조건 확인",
-      "conditions": [
-        "12.18~12.28"
-      ],
-      "score": 50,
-      "start": "2026-12-18",
-      "end": "2026-12-28",
-      "url": "https://www.thevaluenews.co.kr/news/204554",
-      "image": "https://www.thevaluenews.co.kr/data/cheditor4/2612/e8895327fb4b7fca9cf4265a465ccc7bd2ccb673.jpg",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "source": "auto"
     },
     {
@@ -52,13 +35,13 @@
       "end": "2026-12-30",
       "url": "http://www.popcornnews.net/news/articleView.html?idxno=143961",
       "image": "https://cdn.popcornnews.net/news/photo/202612/143961_171221_3018.jpg",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "source": "auto"
     },
     {
       "brand": "스타벅스",
       "category": "커피",
-      "title": "스타벅스, 연말 홈카페 기획전…홀케이크 등 최대 40% 할인",
+      "title": "스타벅스, 연말 홈카페 ‘스위트 딜라이츠’…푸드 최대 40% 할인",
       "benefit": "최대 40% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -67,9 +50,9 @@
       "score": 40,
       "start": "2026-12-17",
       "end": "2026-12-31",
-      "url": "https://theggnews.com/ko-kr/articles/28959",
-      "image": null,
-      "checked": "2026-12-22",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
+      "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
+      "checked": "2026-12-23",
       "source": "auto"
     },
     {
@@ -86,7 +69,7 @@
       "end": "2026-12-31",
       "url": "https://www.slist.kr/news/articleView.html?idxno=788983",
       "image": "https://cdn.slist.kr/news/photo/202612/788983_1203767_4756.jpg",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "source": "auto"
     },
     {
@@ -103,7 +86,7 @@
       "end": "2026-12-31",
       "url": "https://news.jkn.co.kr/post/1170181",
       "image": null,
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "source": "auto"
     },
     {
@@ -120,7 +103,7 @@
       "end": "2026-12-31",
       "url": "https://www.yna.co.kr/view/AKR20261213016500030",
       "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213016500030_01_i_P4.jpg",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "source": "auto"
     },
     {
@@ -137,7 +120,7 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261221000209",
       "image": "https://img.newspim.com/news/2026/12/21/2612210936056240_t1.jpg",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "source": "auto"
     },
     {
@@ -154,7 +137,7 @@
       "end": "2027-01-03",
       "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339438",
       "image": "https://cdn.newstap.co.kr/news/photo/202612/339438_451182_5411.jpg",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "source": "auto"
     },
     {
@@ -171,7 +154,7 @@
       "end": "2027-01-05",
       "url": "https://www.wikitree.co.kr/articles/1185048",
       "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/21/202612211442073560.jpg",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "source": "auto"
     },
     {
@@ -188,7 +171,7 @@
       "end": "2027-01-10",
       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500647",
       "image": "https://cdn.specialtimes.co.kr/news/photo/202612/500647_481284_91.jpg",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "source": "auto"
     },
     {
@@ -205,24 +188,7 @@
       "end": "2027-01-13",
       "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
       "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012521_67426_3147.png",
-      "checked": "2026-12-22",
-      "source": "auto"
-    },
-    {
-      "brand": "하나카드",
-      "category": "결제수단",
-      "title": "하나카드, 새해맞이 트래블로그 이벤트…환전·해외결제 혜택 제공",
-      "benefit": "20% 적립",
-      "how": "하나카드 결제",
-      "conditions": [
-        "12.15~2.14"
-      ],
-      "score": 20,
-      "start": "2026-12-15",
-      "end": "2027-02-14",
-      "url": "https://www.newspim.com/news/view/20261215000867",
-      "image": "https://img.newspim.com/news/2026/12/15/2612151458232180_586_tc.jpg",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "source": "auto"
     }
   ]
