@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:15+09:00",
+  "updated": "2026-12-23T19:52+09:00",
   "count": 11,
   "events": [
     {
@@ -28,13 +28,47 @@
       "benefit": "3,400원 할인",
       "how": "조건 확인",
       "conditions": [
-        "12.22~12.25"
+        "12.23~12.25"
       ],
       "score": 14,
-      "start": "2026-12-22",
+      "start": "2026-12-23",
       "end": "2026-12-25",
       "url": "https://www.inthenews.co.kr/news/article.html?no=96303",
       "image": "https://www.inthenews.co.kr/data/photos/20261252/art_17979884957185_e8bee9.jpg",
+      "checked": "2026-12-23",
+      "source": "auto"
+    },
+    {
+      "brand": "배달의민족",
+      "category": "배달",
+      "title": "배민·쿠팡이츠 앱 켜세요…굽네 인기 피자 3천원 싸진다",
+      "benefit": "3,000원 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.21~12.27"
+      ],
+      "score": 12,
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "url": "https://www.msn.com/ko-kr/news/other/%EB%B0%B0%EB%AF%BC-%EC%BF%A0%ED%8C%A1%EC%9D%B4%EC%B8%A0-%EC%95%B1-%EC%BC%9C%EC%84%B8%EC%9A%94-%EA%B5%BD%EB%84%A4-%EC%9D%B8%EA%B8%B0-%ED%94%BC%EC%9E%90-3%EC%B2%9C%EC%9B%90-%EC%8B%B8%EC%A7%84%EB%8B%A4/ar-AA2k1zj9",
+      "image": null,
+      "checked": "2026-12-23",
+      "source": "auto"
+    },
+    {
+      "brand": "버거킹",
+      "category": "버거",
+      "title": "버거킹, 연말 맞아 인기 메뉴 소개하는 '2026 버거킹 어워즈' 개최",
+      "benefit": "최대 40% 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.21~12.27"
+      ],
+      "score": 40,
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "url": "https://www.news1.kr/industry/distribution/6393051",
+      "image": "https://i3n.news1.kr/system/photos/2026/12/21/8272868/high.jpg",
       "checked": "2026-12-23",
       "source": "auto"
     },
@@ -58,7 +92,7 @@
     {
       "brand": "스타벅스",
       "category": "커피",
-      "title": "스타벅스, 연말 홈카페 기획전…홀케이크 등 최대 40% 할인",
+      "title": "스타벅스, 연말 홈카페 ‘스위트 딜라이츠’…푸드 최대 40% 할인",
       "benefit": "최대 40% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -67,25 +101,8 @@
       "score": 40,
       "start": "2026-12-17",
       "end": "2026-12-31",
-      "url": "https://theggnews.com/ko-kr/articles/28959",
-      "image": null,
-      "checked": "2026-12-23",
-      "source": "auto"
-    },
-    {
-      "brand": "스타벅스",
-      "category": "커피",
-      "title": "스타벅스, 네이버페이 QR결제 도입...포인트 적립 및 할인 이벤트",
-      "benefit": "20% 할인",
-      "how": "네이버페이 결제",
-      "conditions": [
-        "12.11~12.31"
-      ],
-      "score": 20,
-      "start": "2026-12-11",
-      "end": "2026-12-31",
-      "url": "https://www.slist.kr/news/articleView.html?idxno=788983",
-      "image": "https://cdn.slist.kr/news/photo/202612/788983_1203767_4756.jpg",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
+      "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
       "checked": "2026-12-23",
       "source": "auto"
     },
@@ -103,23 +120,6 @@
       "end": "2026-12-31",
       "url": "https://news.jkn.co.kr/post/1170181",
       "image": null,
-      "checked": "2026-12-23",
-      "source": "auto"
-    },
-    {
-      "brand": "세븐일레븐",
-      "category": "편의점",
-      "title": "세븐일레븐, 연말 맞아 글로벌 디저트 7종 할인",
-      "benefit": "20% 할인",
-      "how": "조건 확인",
-      "conditions": [
-        "12.13~12.31"
-      ],
-      "score": 20,
-      "start": "2026-12-13",
-      "end": "2026-12-31",
-      "url": "https://www.yna.co.kr/view/AKR20261213016500030",
-      "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213016500030_01_i_P4.jpg",
       "checked": "2026-12-23",
       "source": "auto"
     },
