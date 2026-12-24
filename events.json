@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T01:47+09:00",
-  "count": 12,
+  "updated": "2026-12-24T15:22+09:00",
+  "count": 13,
   "events": [
     {
       "brand": "요기요",
@@ -33,7 +33,7 @@
       "start": "2026-12-23",
       "end": "2026-12-28",
       "url": "https://www.hankyung.com/article/202612237037i",
-      "image": null,
+      "image": "https://img.hankyung.com/photo/202612/01.46827349.1.jpg",
       "checked": "2026-12-24",
       "source": "auto"
     },
@@ -160,17 +160,17 @@
     {
       "brand": "버거킹",
       "category": "버거",
-      "title": "버거킹 햄버거 2개 6000원 행사 메뉴",
-      "benefit": "7,000원 할인",
-      "how": "매장 방문",
+      "title": "버거킹, 연말 인기 메뉴 할인 행사…최대 40% 할인",
+      "benefit": "최대 40% 할인",
+      "how": "앱에서 주문",
       "conditions": [
-        "12.21~1.5"
+        "12.21~1.3"
       ],
-      "score": 28,
+      "score": 40,
       "start": "2026-12-21",
-      "end": "2027-01-05",
-      "url": "https://www.wikitree.co.kr/articles/1185048",
-      "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/21/202612211442073560.jpg",
+      "end": "2027-01-03",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033628",
+      "image": "https://cdn.m-i.kr/news/photo/202612/2033628_2034933_1044.jpg",
       "checked": "2026-12-24",
       "source": "auto"
     },
@@ -205,6 +205,23 @@
       "end": "2027-01-13",
       "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
       "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012521_67426_3147.png",
+      "checked": "2026-12-24",
+      "source": "auto"
+    },
+    {
+      "brand": "하나카드",
+      "category": "결제수단",
+      "title": "하나카드, 새해맞이 트래블로그 이벤트…환전·해외결제 혜택 제공",
+      "benefit": "20% 적립",
+      "how": "하나카드 결제",
+      "conditions": [
+        "12.15~2.14"
+      ],
+      "score": 20,
+      "start": "2026-12-15",
+      "end": "2027-02-14",
+      "url": "https://www.newspim.com/news/view/20261215000867",
+      "image": "https://img.newspim.com/news/2026/12/15/2612151458232180_586_tc.jpg",
       "checked": "2026-12-24",
       "source": "auto"
     }
