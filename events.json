@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T01:41+09:00",
-  "count": 11,
+  "updated": "2026-12-25T15:24+09:00",
+  "count": 12,
   "events": [
     {
       "brand": "요기요",
@@ -74,17 +74,17 @@
     {
       "brand": "스타벅스",
       "category": "커피",
-      "title": "스타벅스, 네이버페이 QR결제 도입...포인트 적립 및 할인 이벤트",
-      "benefit": "20% 할인",
+      "title": "스타벅스, 전 매장서 네이버페이 QR 결제 도입…31일까지 공동 이벤트",
+      "benefit": "20% 할인 (최대 2,000원)",
       "how": "네이버페이 결제",
       "conditions": [
         "12.11~12.31"
       ],
-      "score": 20,
+      "score": 8,
       "start": "2026-12-11",
       "end": "2026-12-31",
-      "url": "https://www.slist.kr/news/articleView.html?idxno=788983",
-      "image": "https://cdn.slist.kr/news/photo/202612/788983_1203767_4756.jpg",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=888935",
+      "image": "https://cdn.gokorea.kr/news/photo/202612/888935_166733_625.jpg",
       "checked": "2026-12-25",
       "source": "auto"
     },
@@ -155,6 +155,23 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261221000209",
       "image": "https://img.newspim.com/news/2026/12/21/2612210936056240_t1.jpg",
+      "checked": "2026-12-25",
+      "source": "auto"
+    },
+    {
+      "brand": "버거킹",
+      "category": "버거",
+      "title": "버거킹, 연말 인기 메뉴 할인 행사…최대 40% 할인",
+      "benefit": "최대 40% 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.21~1.3"
+      ],
+      "score": 40,
+      "start": "2026-12-21",
+      "end": "2027-01-03",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033628",
+      "image": "https://cdn.m-i.kr/news/photo/202612/2033628_2034933_1044.jpg",
       "checked": "2026-12-25",
       "source": "auto"
     },
