@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T15:24+09:00",
-  "count": 12,
+  "updated": "2026-12-25T20:03+09:00",
+  "count": 11,
   "events": [
     {
       "brand": "요기요",
@@ -68,23 +68,6 @@
       "end": "2026-12-31",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
       "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
-      "checked": "2026-12-25",
-      "source": "auto"
-    },
-    {
-      "brand": "스타벅스",
-      "category": "커피",
-      "title": "스타벅스, 전 매장서 네이버페이 QR 결제 도입…31일까지 공동 이벤트",
-      "benefit": "20% 할인 (최대 2,000원)",
-      "how": "네이버페이 결제",
-      "conditions": [
-        "12.11~12.31"
-      ],
-      "score": 8,
-      "start": "2026-12-11",
-      "end": "2026-12-31",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=888935",
-      "image": "https://cdn.gokorea.kr/news/photo/202612/888935_166733_625.jpg",
       "checked": "2026-12-25",
       "source": "auto"
     },
