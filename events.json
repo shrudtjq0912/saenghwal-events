@@ -1,24 +1,7 @@
 {
-  "updated": "2026-12-25T20:03+09:00",
-  "count": 11,
+  "updated": "2026-12-26T01:44+09:00",
+  "count": 9,
   "events": [
-    {
-      "brand": "요기요",
-      "category": "배달",
-      "title": "요기요, 크리스마스 맞이 피자헛 단독 할인 프로모션…최대 2만3400원 할인",
-      "benefit": "3,400원 할인",
-      "how": "조건 확인",
-      "conditions": [
-        "12.23~12.25"
-      ],
-      "score": 14,
-      "start": "2026-12-23",
-      "end": "2026-12-25",
-      "url": "https://www.inthenews.co.kr/news/article.html?no=96303",
-      "image": "https://www.inthenews.co.kr/data/photos/20261252/art_17979884957185_e8bee9.jpg",
-      "checked": "2026-12-25",
-      "source": "auto"
-    },
     {
       "brand": "도미노피자",
       "category": "치킨·피자",
@@ -34,7 +17,7 @@
       "end": "2026-12-28",
       "url": "https://www.hankyung.com/article/202612237037i",
       "image": "https://img.hankyung.com/photo/202612/01.46827349.1.jpg",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "source": "auto"
     },
     {
@@ -51,7 +34,7 @@
       "end": "2026-12-30",
       "url": "http://www.popcornnews.net/news/articleView.html?idxno=143961",
       "image": "https://cdn.popcornnews.net/news/photo/202612/143961_171221_3018.jpg",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "source": "auto"
     },
     {
@@ -68,7 +51,7 @@
       "end": "2026-12-31",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
       "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "source": "auto"
     },
     {
@@ -86,7 +69,7 @@
       "end": "2026-12-31",
       "url": "https://www.fnnews.com/news/202612130827489301",
       "image": "https://image.fnnews.com/resource/media/image/2026/12/13/202612130827453532_e.jpg",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "source": "auto"
     },
     {
@@ -103,25 +86,7 @@
       "end": "2026-12-31",
       "url": "https://news.jkn.co.kr/post/1170181",
       "image": null,
-      "checked": "2026-12-25",
-      "source": "auto"
-    },
-    {
-      "brand": "bhc",
-      "category": "치킨·피자",
-      "title": "bhc, 연말 감사제 진행…신메뉴 투표·할인 혜택",
-      "benefit": "5,000원 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.17~12.31",
-        "추첨 2026명"
-      ],
-      "score": 20,
-      "start": "2026-12-17",
-      "end": "2026-12-31",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307392",
-      "image": "https://cdn.financialpost.co.kr/news/photo/202612/307392_415398_2719.jpg",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "source": "auto"
     },
     {
@@ -138,7 +103,7 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261221000209",
       "image": "https://img.newspim.com/news/2026/12/21/2612210936056240_t1.jpg",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "source": "auto"
     },
     {
@@ -155,7 +120,7 @@
       "end": "2027-01-03",
       "url": "https://www.m-i.kr/news/articleView.html?idxno=2033628",
       "image": "https://cdn.m-i.kr/news/photo/202612/2033628_2034933_1044.jpg",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "source": "auto"
     },
     {
@@ -172,7 +137,7 @@
       "end": "2027-01-10",
       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500647",
       "image": "https://cdn.specialtimes.co.kr/news/photo/202612/500647_481284_91.jpg",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "source": "auto"
     },
     {
@@ -189,7 +154,7 @@
       "end": "2027-01-13",
       "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
       "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012521_67426_3147.png",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "source": "auto"
     }
   ]
