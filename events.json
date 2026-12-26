@@ -1,22 +1,38 @@
 {
-  "updated": "2026-12-26T01:44+09:00",
-  "count": 9,
+  "updated": "2026-12-26T15:11+09:00",
+  "count": 11,
   "events": [
+    {
+      "brand": "네이버페이",
+      "category": "결제수단",
+      "title": "네이버페이, 연말 맞아 케이크 최대 40% 할인 혜택",
+      "benefit": "최대 40% 할인",
+      "how": "네이버페이 결제",
+      "conditions": [
+        "12.18~12.27"
+      ],
+      "score": 40,
+      "start": "2026-12-18",
+      "end": "2026-12-27",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330583",
+      "image": "https://cdn.pointdaily.co.kr/news/photo/202612/330583_328057_1551.jpg",
+      "checked": "2026-12-26",
+      "source": "auto"
+    },
     {
       "brand": "도미노피자",
       "category": "치킨·피자",
-      "title": "도미노피자, 26~28일 모든 피자 포장 주문 50% 할인",
+      "title": "도미노피자 방문포장 50% 할인 가격은… 신제품 1만4500원부터 구매",
       "benefit": "50% 할인",
       "how": "앱에서 주문",
       "conditions": [
-        "12.23~12.28",
-        "앱 주문 시"
+        "12.25~12.28"
       ],
       "score": 50,
-      "start": "2026-12-23",
+      "start": "2026-12-25",
       "end": "2026-12-28",
-      "url": "https://www.hankyung.com/article/202612237037i",
-      "image": "https://img.hankyung.com/photo/202612/01.46827349.1.jpg",
+      "url": "https://www.diarypoint.com/news/articleView.html?idxno=8654",
+      "image": "https://www.diarypoint.com/media/48b85542-3378-40e2-af75-2840c237179f.jpg",
       "checked": "2026-12-26",
       "source": "auto"
     },
@@ -90,36 +106,72 @@
       "source": "auto"
     },
     {
+      "brand": "bhc",
+      "category": "치킨·피자",
+      "title": "bhc, '2026 연말 감사제' 진행... 신메뉴 투표하면 쿠폰 준다",
+      "benefit": "5,000원 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.18~12.31",
+        "추첨 2026명"
+      ],
+      "score": 20,
+      "start": "2026-12-18",
+      "end": "2026-12-31",
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200258",
+      "image": "https://cdn.ggilbo.com/news/photo/202612/1200258_1053852_3512.jpg",
+      "checked": "2026-12-26",
+      "source": "auto"
+    },
+    {
       "brand": "SKT",
       "category": "통신사",
-      "title": "SKT, 연말 맞아 외식 최대 50% 할인…해외 로밍 혜택도 확대",
-      "benefit": "최대 50% 할인",
-      "how": "매장 방문",
+      "title": "SK텔레콤, 연말 T멤버십 할인·로밍 이벤트…케이크 40% 할인",
+      "benefit": "40% 할인",
+      "how": "조건 확인",
       "conditions": [
         "12.21~12.31"
       ],
-      "score": 50,
+      "score": 40,
       "start": "2026-12-21",
       "end": "2026-12-31",
-      "url": "https://www.newspim.com/news/view/20261221000209",
-      "image": "https://img.newspim.com/news/2026/12/21/2612210936056240_t1.jpg",
+      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307511",
+      "image": "https://cdn.newsquest.co.kr/news/photo/202612/307511_209008_1313.jpg",
+      "checked": "2026-12-26",
+      "source": "auto"
+    },
+    {
+      "brand": "KT",
+      "category": "통신사",
+      "title": "KT·LG유플러스 연말 혜택…빵집 4,000원 할인·휴대폰결제 최대 3만원",
+      "benefit": "4,000원 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.26~12.31",
+        "앱 주문 시"
+      ],
+      "score": 16,
+      "start": "2026-12-26",
+      "end": "2026-12-31",
+      "url": "https://www.reviewtimes.co.kr/news/articleView.html?idxno=13836",
+      "image": "https://cdn.reviewtimes.co.kr/news/photo/202612/13836_84518_013.jpg",
       "checked": "2026-12-26",
       "source": "auto"
     },
     {
       "brand": "버거킹",
       "category": "버거",
-      "title": "버거킹, 연말 인기 메뉴 할인 행사…최대 40% 할인",
-      "benefit": "최대 40% 할인",
-      "how": "앱에서 주문",
+      "title": "버거킹 햄버거 2개 6000원 행사 메뉴",
+      "benefit": "7,000원 할인",
+      "how": "매장 방문",
       "conditions": [
-        "12.21~1.3"
+        "12.21~1.5"
       ],
-      "score": 40,
+      "score": 28,
       "start": "2026-12-21",
-      "end": "2027-01-03",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033628",
-      "image": "https://cdn.m-i.kr/news/photo/202612/2033628_2034933_1044.jpg",
+      "end": "2027-01-05",
+      "url": "https://www.wikitree.co.kr/articles/1185048",
+      "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/21/202612211442073560.jpg",
       "checked": "2026-12-26",
       "source": "auto"
     },
@@ -137,23 +189,6 @@
       "end": "2027-01-10",
       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500647",
       "image": "https://cdn.specialtimes.co.kr/news/photo/202612/500647_481284_91.jpg",
-      "checked": "2026-12-26",
-      "source": "auto"
-    },
-    {
-      "brand": "네이버페이",
-      "category": "결제수단",
-      "title": "네이버페이, 연말 케이크 최대 40% 할인…교통카드 충전시 최대 1만1000원 혜택",
-      "benefit": "최대 40% 할인",
-      "how": "네이버페이 결제",
-      "conditions": [
-        "12.19~1.13"
-      ],
-      "score": 40,
-      "start": "2026-12-19",
-      "end": "2027-01-13",
-      "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
-      "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012521_67426_3147.png",
       "checked": "2026-12-26",
       "source": "auto"
     }
