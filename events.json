@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:11+09:00",
+  "updated": "2026-12-26T19:35+09:00",
   "count": 11,
   "events": [
     {
@@ -126,17 +126,17 @@
     {
       "brand": "SKT",
       "category": "통신사",
-      "title": "SK텔레콤, 연말 T멤버십 할인·로밍 이벤트…케이크 40% 할인",
-      "benefit": "40% 할인",
-      "how": "조건 확인",
+      "title": "SKT, 연말 맞아 외식 최대 50% 할인…해외 로밍 혜택도 확대",
+      "benefit": "최대 50% 할인",
+      "how": "매장 방문",
       "conditions": [
         "12.21~12.31"
       ],
-      "score": 40,
+      "score": 50,
       "start": "2026-12-21",
       "end": "2026-12-31",
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307511",
-      "image": "https://cdn.newsquest.co.kr/news/photo/202612/307511_209008_1313.jpg",
+      "url": "https://www.newspim.com/news/view/20261221000209",
+      "image": "https://img.newspim.com/news/2026/12/21/2612210936056240_t1.jpg",
       "checked": "2026-12-26",
       "source": "auto"
     },
@@ -161,17 +161,17 @@
     {
       "brand": "버거킹",
       "category": "버거",
-      "title": "버거킹 햄버거 2개 6000원 행사 메뉴",
-      "benefit": "7,000원 할인",
-      "how": "매장 방문",
+      "title": "버거킹, 연말 인기 메뉴 할인 행사…최대 40% 할인",
+      "benefit": "최대 40% 할인",
+      "how": "앱에서 주문",
       "conditions": [
-        "12.21~1.5"
+        "12.21~1.3"
       ],
-      "score": 28,
+      "score": 40,
       "start": "2026-12-21",
-      "end": "2027-01-05",
-      "url": "https://www.wikitree.co.kr/articles/1185048",
-      "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/21/202612211442073560.jpg",
+      "end": "2027-01-03",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033628",
+      "image": "https://cdn.m-i.kr/news/photo/202612/2033628_2034933_1044.jpg",
       "checked": "2026-12-26",
       "source": "auto"
     },
