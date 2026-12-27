@@ -1,24 +1,7 @@
 {
-  "updated": "2026-12-27T14:59+09:00",
+  "updated": "2026-12-27T19:43+09:00",
   "count": 12,
   "events": [
-    {
-      "brand": "버거킹",
-      "category": "버거",
-      "title": "버거킹, 연말 맞아 인기 메뉴 소개하는 '2026 버거킹 어워즈' 개최",
-      "benefit": "최대 40% 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.21~12.27"
-      ],
-      "score": 40,
-      "start": "2026-12-21",
-      "end": "2026-12-27",
-      "url": "https://www.news1.kr/industry/distribution/6393051",
-      "image": "https://i3n.news1.kr/system/photos/2026/12/21/8272868/high.jpg",
-      "checked": "2026-12-27",
-      "source": "auto"
-    },
     {
       "brand": "도미노피자",
       "category": "치킨·피자",
@@ -67,6 +50,23 @@
       "end": "2026-12-31",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
       "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
+      "checked": "2026-12-27",
+      "source": "auto"
+    },
+    {
+      "brand": "스타벅스",
+      "category": "커피",
+      "title": "스타벅스, 오늘부터 전국 매장서 네이버페이 QR 결제 도입",
+      "benefit": "20% 할인",
+      "how": "네이버페이 결제",
+      "conditions": [
+        "12.11~12.31"
+      ],
+      "score": 20,
+      "start": "2026-12-11",
+      "end": "2026-12-31",
+      "url": "https://www.yna.co.kr/view/AKR20261211042800030",
+      "image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211042800030_01_i_P4.jpg",
       "checked": "2026-12-27",
       "source": "auto"
     },
