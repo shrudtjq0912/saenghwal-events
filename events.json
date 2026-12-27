@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-27T00:48+09:00",
-  "count": 10,
+  "updated": "2026-12-27T14:59+09:00",
+  "count": 12,
   "events": [
+    {
+      "brand": "버거킹",
+      "category": "버거",
+      "title": "버거킹, 연말 맞아 인기 메뉴 소개하는 '2026 버거킹 어워즈' 개최",
+      "benefit": "최대 40% 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.21~12.27"
+      ],
+      "score": 40,
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "url": "https://www.news1.kr/industry/distribution/6393051",
+      "image": "https://i3n.news1.kr/system/photos/2026/12/21/8272868/high.jpg",
+      "checked": "2026-12-27",
+      "source": "auto"
+    },
     {
       "brand": "도미노피자",
       "category": "치킨·피자",
@@ -39,7 +56,7 @@
     {
       "brand": "스타벅스",
       "category": "커피",
-      "title": "스타벅스, 연말 홈카페 기획전…홀케이크 등 최대 40% 할인",
+      "title": "스타벅스, 연말 홈카페 ‘스위트 딜라이츠’…푸드 최대 40% 할인",
       "benefit": "최대 40% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -48,26 +65,25 @@
       "score": 40,
       "start": "2026-12-17",
       "end": "2026-12-31",
-      "url": "https://theggnews.com/ko-kr/articles/28959",
-      "image": null,
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
+      "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
       "checked": "2026-12-27",
       "source": "auto"
     },
     {
       "brand": "세븐일레븐",
       "category": "편의점",
-      "title": "세븐일레븐, 홈파티 시즌 맞아 인기 글로벌 디저트 7종 할인",
+      "title": "세븐일레븐, 연말 맞아 글로벌 디저트 7종 할인",
       "benefit": "20% 할인",
       "how": "조건 확인",
       "conditions": [
-        "12.13~12.31",
-        "추첨 100명"
+        "12.13~12.31"
       ],
       "score": 20,
       "start": "2026-12-13",
       "end": "2026-12-31",
-      "url": "https://www.fnnews.com/news/202612130827489301",
-      "image": "https://image.fnnews.com/resource/media/image/2026/12/13/202612130827453532_e.jpg",
+      "url": "https://www.yna.co.kr/view/AKR20261213016500030",
+      "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213016500030_01_i_P4.jpg",
       "checked": "2026-12-27",
       "source": "auto"
     },
@@ -103,6 +119,23 @@
       "end": "2026-12-31",
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307392",
       "image": "https://cdn.financialpost.co.kr/news/photo/202612/307392_415398_2719.jpg",
+      "checked": "2026-12-27",
+      "source": "auto"
+    },
+    {
+      "brand": "SKT",
+      "category": "통신사",
+      "title": "SKT, 연말 맞아 외식 최대 50% 할인…해외 로밍 혜택도 확대",
+      "benefit": "최대 50% 할인",
+      "how": "매장 방문",
+      "conditions": [
+        "12.21~12.31"
+      ],
+      "score": 50,
+      "start": "2026-12-21",
+      "end": "2026-12-31",
+      "url": "https://www.newspim.com/news/view/20261221000209",
+      "image": "https://img.newspim.com/news/2026/12/21/2612210936056240_t1.jpg",
       "checked": "2026-12-27",
       "source": "auto"
     },
