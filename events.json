@@ -1,24 +1,7 @@
 {
-  "updated": "2026-12-28T21:23+09:00",
-  "count": 10,
+  "updated": "2026-12-29T05:14+09:00",
+  "count": 9,
   "events": [
-    {
-      "brand": "도미노피자",
-      "category": "치킨·피자",
-      "title": "도미노피자 방문포장 50% 할인 가격은… 신제품 1만4500원부터 구매",
-      "benefit": "50% 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.25~12.28"
-      ],
-      "score": 50,
-      "start": "2026-12-25",
-      "end": "2026-12-28",
-      "url": "https://www.diarypoint.com/news/articleView.html?idxno=8654",
-      "image": "https://www.diarypoint.com/media/48b85542-3378-40e2-af75-2840c237179f.jpg",
-      "checked": "2026-12-28",
-      "source": "auto"
-    },
     {
       "brand": "스타벅스",
       "category": "커피",
@@ -33,7 +16,7 @@
       "end": "2026-12-31",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
       "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "source": "auto"
     },
     {
@@ -50,7 +33,24 @@
       "end": "2026-12-31",
       "url": "https://www.yna.co.kr/view/AKR20261211042800030",
       "image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211042800030_01_i_P4.jpg",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
+      "source": "auto"
+    },
+    {
+      "brand": "세븐일레븐",
+      "category": "편의점",
+      "title": "세븐일레븐, 연말 맞아 글로벌 디저트 7종 할인",
+      "benefit": "20% 할인",
+      "how": "조건 확인",
+      "conditions": [
+        "12.13~12.31"
+      ],
+      "score": 20,
+      "start": "2026-12-13",
+      "end": "2026-12-31",
+      "url": "https://www.yna.co.kr/view/AKR20261213016500030",
+      "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213016500030_01_i_P4.jpg",
+      "checked": "2026-12-29",
       "source": "auto"
     },
     {
@@ -67,25 +67,7 @@
       "end": "2026-12-31",
       "url": "https://news.jkn.co.kr/post/1170181",
       "image": null,
-      "checked": "2026-12-28",
-      "source": "auto"
-    },
-    {
-      "brand": "bhc",
-      "category": "치킨·피자",
-      "title": "bhc, 연말 감사제 진행…신메뉴 투표·할인 혜택",
-      "benefit": "5,000원 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.17~12.31",
-        "추첨 2026명"
-      ],
-      "score": 20,
-      "start": "2026-12-17",
-      "end": "2026-12-31",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307392",
-      "image": "https://cdn.financialpost.co.kr/news/photo/202612/307392_415398_2719.jpg",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "source": "auto"
     },
     {
@@ -102,7 +84,7 @@
       "end": "2026-12-31",
       "url": "https://www.newspim.com/news/view/20261221000209",
       "image": "https://img.newspim.com/news/2026/12/21/2612210936056240_t1.jpg",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "source": "auto"
     },
     {
@@ -120,7 +102,7 @@
       "end": "2026-12-31",
       "url": "https://www.reviewtimes.co.kr/news/articleView.html?idxno=13836",
       "image": "https://cdn.reviewtimes.co.kr/news/photo/202612/13836_84518_013.jpg",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "source": "auto"
     },
     {
@@ -137,7 +119,7 @@
       "end": "2027-01-05",
       "url": "https://www.wikitree.co.kr/articles/1185048",
       "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/21/202612211442073560.jpg",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "source": "auto"
     },
     {
@@ -154,7 +136,7 @@
       "end": "2027-01-10",
       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500647",
       "image": "https://cdn.specialtimes.co.kr/news/photo/202612/500647_481284_91.jpg",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "source": "auto"
     },
     {
@@ -171,7 +153,7 @@
       "end": "2027-01-13",
       "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
       "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012521_67426_3147.png",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "source": "auto"
     }
   ]
