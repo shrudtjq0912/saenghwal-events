@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:25+09:00",
+  "updated": "2026-12-28T15:55+09:00",
   "count": 11,
   "events": [
     {
@@ -20,23 +20,6 @@
       "source": "auto"
     },
     {
-      "brand": "교촌",
-      "category": "치킨·피자",
-      "title": "교촌치킨, 연말 맞아 ‘럭키박스’ 이벤트...쿠폰 100% 당첨 혜택",
-      "benefit": "5,000원 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.14~12.30"
-      ],
-      "score": 20,
-      "start": "2026-12-14",
-      "end": "2026-12-30",
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=143961",
-      "image": "https://cdn.popcornnews.net/news/photo/202612/143961_171221_3018.jpg",
-      "checked": "2026-12-28",
-      "source": "auto"
-    },
-    {
       "brand": "스타벅스",
       "category": "커피",
       "title": "스타벅스, 연말 홈카페 ‘스위트 딜라이츠’…푸드 최대 40% 할인",
@@ -50,6 +33,23 @@
       "end": "2026-12-31",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
       "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
+      "checked": "2026-12-28",
+      "source": "auto"
+    },
+    {
+      "brand": "스타벅스",
+      "category": "커피",
+      "title": "스타벅스, 오늘부터 전국 매장서 네이버페이 QR 결제 도입",
+      "benefit": "20% 할인",
+      "how": "네이버페이 결제",
+      "conditions": [
+        "12.11~12.31"
+      ],
+      "score": 20,
+      "start": "2026-12-11",
+      "end": "2026-12-31",
+      "url": "https://www.yna.co.kr/view/AKR20261211042800030",
+      "image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211042800030_01_i_P4.jpg",
       "checked": "2026-12-28",
       "source": "auto"
     },
@@ -110,7 +110,7 @@
       "category": "통신사",
       "title": "SKT, 연말 맞아 외식 최대 50% 할인…해외 로밍 혜택도 확대",
       "benefit": "최대 50% 할인",
-      "how": "매장 방문",
+      "how": "조건 확인",
       "conditions": [
         "12.21~12.31"
       ],
