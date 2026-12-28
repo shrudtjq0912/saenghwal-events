@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T15:55+09:00",
-  "count": 11,
+  "updated": "2026-12-28T21:23+09:00",
+  "count": 10,
   "events": [
     {
       "brand": "도미노피자",
@@ -50,23 +50,6 @@
       "end": "2026-12-31",
       "url": "https://www.yna.co.kr/view/AKR20261211042800030",
       "image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211042800030_01_i_P4.jpg",
-      "checked": "2026-12-28",
-      "source": "auto"
-    },
-    {
-      "brand": "세븐일레븐",
-      "category": "편의점",
-      "title": "세븐일레븐, 연말 맞아 글로벌 디저트 7종 할인",
-      "benefit": "20% 할인",
-      "how": "조건 확인",
-      "conditions": [
-        "12.13~12.31"
-      ],
-      "score": 20,
-      "start": "2026-12-13",
-      "end": "2026-12-31",
-      "url": "https://www.yna.co.kr/view/AKR20261213016500030",
-      "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213016500030_01_i_P4.jpg",
       "checked": "2026-12-28",
       "source": "auto"
     },
