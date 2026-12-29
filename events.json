@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T05:14+09:00",
-  "count": 9,
+  "updated": "2026-12-29T16:23+09:00",
+  "count": 13,
   "events": [
     {
       "brand": "스타벅스",
@@ -67,6 +67,24 @@
       "end": "2026-12-31",
       "url": "https://news.jkn.co.kr/post/1170181",
       "image": null,
+      "checked": "2026-12-29",
+      "source": "auto"
+    },
+    {
+      "brand": "bhc",
+      "category": "치킨·피자",
+      "title": "bhc, 연말 감사제 진행…신메뉴 투표·할인 혜택",
+      "benefit": "5,000원 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.17~12.31",
+        "추첨 2026명"
+      ],
+      "score": 20,
+      "start": "2026-12-17",
+      "end": "2026-12-31",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307392",
+      "image": "https://cdn.financialpost.co.kr/news/photo/202612/307392_415398_2719.jpg",
       "checked": "2026-12-29",
       "source": "auto"
     },
@@ -153,6 +171,57 @@
       "end": "2027-01-13",
       "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
       "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012521_67426_3147.png",
+      "checked": "2026-12-29",
+      "source": "auto"
+    },
+    {
+      "brand": "도미노피자",
+      "category": "치킨·피자",
+      "title": "도미노피자, 메타버스 '도미노 스트리트' 운영...가상공간서 할인 혜택 제공",
+      "benefit": "40% 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.29~1.17"
+      ],
+      "score": 40,
+      "start": "2026-12-29",
+      "end": "2027-01-17",
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143317",
+      "image": "https://cdn.e-science.co.kr/news/photo/202612/143317_76629_4734.jpg",
+      "checked": "2026-12-29",
+      "source": "auto"
+    },
+    {
+      "brand": "KB국민카드",
+      "category": "결제수단",
+      "title": "KB국민카드, 마라톤 출전권 이벤트...카드업계, 러닝 마케팅 확산",
+      "benefit": "20% 할인",
+      "how": "KB국민카드 결제",
+      "conditions": [
+        "12.28~1.22"
+      ],
+      "score": 20,
+      "start": "2026-12-28",
+      "end": "2027-01-22",
+      "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174405",
+      "image": "https://cdn.choicenews.co.kr/news/photo/202612/174405_133981_2523.jpg",
+      "checked": "2026-12-29",
+      "source": "auto"
+    },
+    {
+      "brand": "CU",
+      "category": "편의점",
+      "title": "CU, 라면도 차별화 승부…'치트키' 100만개 팔렸다",
+      "benefit": "최대 50% 할인",
+      "how": "조건 확인",
+      "conditions": [
+        "1.1~1.31"
+      ],
+      "score": 50,
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "url": "https://www.msn.com/ko-kr/news/other/cu-%EB%9D%BC%EB%A9%B4%EB%8F%84-%EC%B0%A8%EB%B3%84%ED%99%94-%EC%8A%B9%EB%B6%80-%EC%B9%98%ED%8A%B8%ED%82%A4-100%EB%A7%8C%EA%B0%9C-%ED%8C%94%EB%A0%B8%EB%8B%A4/ar-AA2kvgRX",
+      "image": null,
       "checked": "2026-12-29",
       "source": "auto"
     }
