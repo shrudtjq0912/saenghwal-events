@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:23+09:00",
+  "updated": "2026-12-29T20:37+09:00",
   "count": 13,
   "events": [
     {
@@ -198,10 +198,10 @@
       "benefit": "20% 할인",
       "how": "KB국민카드 결제",
       "conditions": [
-        "12.28~1.22"
+        "12.29~1.22"
       ],
       "score": 20,
-      "start": "2026-12-28",
+      "start": "2026-12-29",
       "end": "2027-01-22",
       "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174405",
       "image": "https://cdn.choicenews.co.kr/news/photo/202612/174405_133981_2523.jpg",
