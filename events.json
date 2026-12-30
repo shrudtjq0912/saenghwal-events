@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T20:14+09:00",
-  "count": 15,
+  "updated": "2026-12-31T02:12+09:00",
+  "count": 14,
   "events": [
     {
       "brand": "스타벅스",
@@ -16,7 +16,7 @@
       "end": "2026-12-31",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
       "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
@@ -33,7 +33,7 @@
       "end": "2026-12-31",
       "url": "https://www.yna.co.kr/view/AKR20261211042800030",
       "image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211042800030_01_i_P4.jpg",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
@@ -50,13 +50,13 @@
       "end": "2026-12-31",
       "url": "https://www.yna.co.kr/view/AKR20261213016500030",
       "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213016500030_01_i_P4.jpg",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
       "brand": "세븐일레븐",
       "category": "편의점",
-      "title": "세븐일레븐 와인·위스키 173종 할인…최대 40% 적용",
+      "title": "세븐일레븐, 와인·위스키 173종 할인…최대 40%",
       "benefit": "최대 40% 할인",
       "how": "조건 확인",
       "conditions": [
@@ -65,9 +65,9 @@
       "score": 40,
       "start": "2026-12-16",
       "end": "2026-12-31",
-      "url": "https://news.jkn.co.kr/post/1170181",
-      "image": null,
-      "checked": "2026-12-30",
+      "url": "https://www.newspim.com/news/view/20261216000226",
+      "image": "https://img.newspim.com/news/2026/12/16/2612160903297430_t1.jpg",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
@@ -85,41 +85,24 @@
       "end": "2026-12-31",
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307392",
       "image": "https://cdn.financialpost.co.kr/news/photo/202612/307392_415398_2719.jpg",
-      "checked": "2026-12-30",
-      "source": "auto"
-    },
-    {
-      "brand": "네이버페이",
-      "category": "결제수단",
-      "title": "네이버페이로 스타벅스 QR 결제…20% 할인·포인트 적립",
-      "benefit": "20% 할인",
-      "how": "네이버페이 결제",
-      "conditions": [
-        "12.11~12.31"
-      ],
-      "score": 20,
-      "start": "2026-12-11",
-      "end": "2026-12-31",
-      "url": "https://www.itdaily.kr/news/articleView.html?idxno=243611",
-      "image": "https://cdn.itdaily.kr/news/photo/202612/243611_249801_2028.jpg",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
       "brand": "SKT",
       "category": "통신사",
-      "title": "SK텔레콤, 연말 T멤버십 할인·로밍 이벤트…케이크 40% 할인",
-      "benefit": "40% 할인",
+      "title": "SKT, 연말 맞아 외식 최대 50% 할인…해외 로밍 혜택도 확대",
+      "benefit": "최대 50% 할인",
       "how": "조건 확인",
       "conditions": [
         "12.21~12.31"
       ],
-      "score": 40,
+      "score": 50,
       "start": "2026-12-21",
       "end": "2026-12-31",
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307511",
-      "image": "https://cdn.newsquest.co.kr/news/photo/202612/307511_209008_1313.jpg",
-      "checked": "2026-12-30",
+      "url": "https://www.newspim.com/news/view/20261221000209",
+      "image": "https://img.newspim.com/news/2026/12/21/2612210936056240_t1.jpg",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
@@ -137,7 +120,7 @@
       "end": "2026-12-31",
       "url": "https://www.reviewtimes.co.kr/news/articleView.html?idxno=13836",
       "image": "https://cdn.reviewtimes.co.kr/news/photo/202612/13836_84518_013.jpg",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
@@ -154,7 +137,7 @@
       "end": "2027-01-03",
       "url": "https://www.newspim.com/news/view/20261214001154",
       "image": "https://img.newspim.com/news/2026/12/14/2612141629319260_t1.jpg",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
@@ -171,7 +154,7 @@
       "end": "2027-01-05",
       "url": "https://www.wikitree.co.kr/articles/1185048",
       "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/21/202612211442073560.jpg",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
@@ -188,7 +171,7 @@
       "end": "2027-01-10",
       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500647",
       "image": "https://cdn.specialtimes.co.kr/news/photo/202612/500647_481284_91.jpg",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
@@ -205,7 +188,7 @@
       "end": "2027-01-13",
       "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
       "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012521_67426_3147.png",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
@@ -222,7 +205,7 @@
       "end": "2027-01-17",
       "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143317",
       "image": "https://cdn.e-science.co.kr/news/photo/202612/143317_76629_4734.jpg",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
@@ -239,7 +222,7 @@
       "end": "2027-01-22",
       "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174405",
       "image": "https://cdn.choicenews.co.kr/news/photo/202612/174405_133981_2523.jpg",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     },
     {
@@ -256,7 +239,7 @@
       "end": "2027-01-31",
       "url": "https://www.msn.com/ko-kr/news/other/cu-%EB%9D%BC%EB%A9%B4%EB%8F%84-%EC%B0%A8%EB%B3%84%ED%99%94-%EC%8A%B9%EB%B6%80-%EC%B9%98%ED%8A%B8%ED%82%A4-100%EB%A7%8C%EA%B0%9C-%ED%8C%94%EB%A0%B8%EB%8B%A4/ar-AA2kvgRX",
       "image": null,
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "source": "auto"
     }
   ]
