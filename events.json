@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T02:12+09:00",
-  "count": 14,
+  "updated": "2026-12-31T15:46+09:00",
+  "count": 15,
   "events": [
     {
       "brand": "스타벅스",
       "category": "커피",
-      "title": "스타벅스, 연말 홈카페 ‘스위트 딜라이츠’…푸드 최대 40% 할인",
+      "title": "스타벅스, 연말 홈카페 기획전…홀케이크 등 최대 40% 할인",
       "benefit": "최대 40% 할인",
       "how": "앱에서 주문",
       "conditions": [
@@ -14,8 +14,8 @@
       "score": 40,
       "start": "2026-12-17",
       "end": "2026-12-31",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889544",
-      "image": "https://cdn.gokorea.kr/news/photo/202612/889544_167383_5836.jpg",
+      "url": "https://theggnews.com/ko-kr/articles/28959",
+      "image": null,
       "checked": "2026-12-31",
       "source": "auto"
     },
@@ -39,6 +39,24 @@
     {
       "brand": "세븐일레븐",
       "category": "편의점",
+      "title": "세븐일레븐, ‘연말 홈파티 치킨’ 행사로 8천 원대 혜택…앱 주문·콜라 증정 이벤트도",
+      "benefit": "최대 13% 할인",
+      "how": "앱에서 주문",
+      "conditions": [
+        "12.25~12.31",
+        "앱 주문 시"
+      ],
+      "score": 13,
+      "start": "2026-12-25",
+      "end": "2026-12-31",
+      "url": "https://www.bizwnews.com/news/articleView.html?idxno=155987",
+      "image": "https://cdn.bizwnews.com/news/photo/202612/155987_174240_5135.jpg",
+      "checked": "2026-12-31",
+      "source": "auto"
+    },
+    {
+      "brand": "세븐일레븐",
+      "category": "편의점",
       "title": "세븐일레븐, 연말 맞아 글로벌 디저트 7종 할인",
       "benefit": "20% 할인",
       "how": "조건 확인",
@@ -50,23 +68,6 @@
       "end": "2026-12-31",
       "url": "https://www.yna.co.kr/view/AKR20261213016500030",
       "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213016500030_01_i_P4.jpg",
-      "checked": "2026-12-31",
-      "source": "auto"
-    },
-    {
-      "brand": "세븐일레븐",
-      "category": "편의점",
-      "title": "세븐일레븐, 와인·위스키 173종 할인…최대 40%",
-      "benefit": "최대 40% 할인",
-      "how": "조건 확인",
-      "conditions": [
-        "12.16~12.31"
-      ],
-      "score": 40,
-      "start": "2026-12-16",
-      "end": "2026-12-31",
-      "url": "https://www.newspim.com/news/view/20261216000226",
-      "image": "https://img.newspim.com/news/2026/12/16/2612160903297430_t1.jpg",
       "checked": "2026-12-31",
       "source": "auto"
     },
@@ -239,6 +240,23 @@
       "end": "2027-01-31",
       "url": "https://www.msn.com/ko-kr/news/other/cu-%EB%9D%BC%EB%A9%B4%EB%8F%84-%EC%B0%A8%EB%B3%84%ED%99%94-%EC%8A%B9%EB%B6%80-%EC%B9%98%ED%8A%B8%ED%82%A4-100%EB%A7%8C%EA%B0%9C-%ED%8C%94%EB%A0%B8%EB%8B%A4/ar-AA2kvgRX",
       "image": null,
+      "checked": "2026-12-31",
+      "source": "auto"
+    },
+    {
+      "brand": "NH농협카드",
+      "category": "결제수단",
+      "title": "농협카드, 해외여행객 대상 유니온페이 즉시할인 이벤트 열어",
+      "benefit": "최대 13% 할인",
+      "how": "농협카드 결제",
+      "conditions": [
+        "12.20~3.15"
+      ],
+      "score": 13,
+      "start": "2026-12-20",
+      "end": "2027-03-15",
+      "url": "https://www.bizwnews.com/news/articleView.html?idxno=155807",
+      "image": "https://cdn.bizwnews.com/news/photo/202612/155807_174042_2319.jpg",
       "checked": "2026-12-31",
       "source": "auto"
     }
