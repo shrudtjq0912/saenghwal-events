@@ -1,126 +1,39 @@
 {
-  "updated": "2026-12-31T20:32+09:00",
-  "count": 13,
+  "updated": "2027-01-01T02:25+09:00",
+  "count": 7,
   "events": [
     {
-      "brand": "스타벅스",
-      "category": "커피",
-      "title": "스타벅스, 연말 홈카페 기획전…홀케이크 등 최대 40% 할인",
-      "benefit": "최대 40% 할인",
-      "how": "앱에서 주문",
+      "brand": "쿠팡이츠",
+      "category": "배달",
+      "title": "쿠팡이츠, 와우회원 외식 할인…내년 1월 3일까지 최대 1만원",
+      "benefit": "3,000원 할인",
+      "how": "배달 주문",
       "conditions": [
-        "12.17~12.31"
+        "12.14~1.3"
       ],
-      "score": 40,
-      "start": "2026-12-17",
-      "end": "2026-12-31",
-      "url": "https://theggnews.com/ko-kr/articles/28959",
-      "image": null,
-      "checked": "2026-12-31",
-      "source": "auto"
-    },
-    {
-      "brand": "스타벅스",
-      "category": "커피",
-      "title": "스타벅스, 오늘부터 전국 매장서 네이버페이 QR 결제 도입",
-      "benefit": "20% 할인",
-      "how": "네이버페이 결제",
-      "conditions": [
-        "12.11~12.31"
-      ],
-      "score": 20,
-      "start": "2026-12-11",
-      "end": "2026-12-31",
-      "url": "https://www.yna.co.kr/view/AKR20261211042800030",
-      "image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211042800030_01_i_P4.jpg",
-      "checked": "2026-12-31",
-      "source": "auto"
-    },
-    {
-      "brand": "세븐일레븐",
-      "category": "편의점",
-      "title": "세븐일레븐, 연말 맞아 글로벌 디저트 7종 할인",
-      "benefit": "20% 할인",
-      "how": "조건 확인",
-      "conditions": [
-        "12.13~12.31"
-      ],
-      "score": 20,
-      "start": "2026-12-13",
-      "end": "2026-12-31",
-      "url": "https://www.yna.co.kr/view/AKR20261213016500030",
-      "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213016500030_01_i_P4.jpg",
-      "checked": "2026-12-31",
-      "source": "auto"
-    },
-    {
-      "brand": "세븐일레븐",
-      "category": "편의점",
-      "title": "세븐일레븐, 와인·위스키 173종 할인…최대 40%",
-      "benefit": "최대 40% 할인",
-      "how": "조건 확인",
-      "conditions": [
-        "12.16~12.31"
-      ],
-      "score": 40,
-      "start": "2026-12-16",
-      "end": "2026-12-31",
-      "url": "https://www.newspim.com/news/view/20261216000226",
-      "image": "https://img.newspim.com/news/2026/12/16/2612160903297430_t1.jpg",
-      "checked": "2026-12-31",
-      "source": "auto"
-    },
-    {
-      "brand": "bhc",
-      "category": "치킨·피자",
-      "title": "bhc, 연말 감사제 진행…신메뉴 투표·할인 혜택",
-      "benefit": "5,000원 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.17~12.31",
-        "추첨 2026명"
-      ],
-      "score": 20,
-      "start": "2026-12-17",
-      "end": "2026-12-31",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307392",
-      "image": "https://cdn.financialpost.co.kr/news/photo/202612/307392_415398_2719.jpg",
-      "checked": "2026-12-31",
-      "source": "auto"
-    },
-    {
-      "brand": "KT",
-      "category": "통신사",
-      "title": "KT·LG유플러스 연말 혜택…빵집 4,000원 할인·휴대폰결제 최대 3만원",
-      "benefit": "4,000원 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.26~12.31",
-        "앱 주문 시"
-      ],
-      "score": 16,
-      "start": "2026-12-26",
-      "end": "2026-12-31",
-      "url": "https://www.reviewtimes.co.kr/news/articleView.html?idxno=13836",
-      "image": "https://cdn.reviewtimes.co.kr/news/photo/202612/13836_84518_013.jpg",
-      "checked": "2026-12-31",
+      "score": 12,
+      "start": "2026-12-14",
+      "end": "2027-01-03",
+      "url": "https://www.newspim.com/news/view/20261214001154",
+      "image": "https://img.newspim.com/news/2026/12/14/2612141629319260_t1.jpg",
+      "checked": "2027-01-01",
       "source": "auto"
     },
     {
       "brand": "버거킹",
       "category": "버거",
-      "title": "버거킹 햄버거 2개 6000원 행사 메뉴",
-      "benefit": "7,000원 할인",
-      "how": "매장 방문",
+      "title": "버거킹, 연말 인기 메뉴 할인 행사…최대 40% 할인",
+      "benefit": "최대 40% 할인",
+      "how": "앱에서 주문",
       "conditions": [
-        "12.21~1.5"
+        "12.21~1.3"
       ],
-      "score": 28,
+      "score": 40,
       "start": "2026-12-21",
-      "end": "2027-01-05",
-      "url": "https://www.wikitree.co.kr/articles/1185048",
-      "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/21/202612211442073560.jpg",
-      "checked": "2026-12-31",
+      "end": "2027-01-03",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033628",
+      "image": "https://cdn.m-i.kr/news/photo/202612/2033628_2034933_1044.jpg",
+      "checked": "2027-01-01",
       "source": "auto"
     },
     {
@@ -137,7 +50,7 @@
       "end": "2027-01-10",
       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500647",
       "image": "https://cdn.specialtimes.co.kr/news/photo/202612/500647_481284_91.jpg",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "auto"
     },
     {
@@ -154,7 +67,7 @@
       "end": "2027-01-13",
       "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
       "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012521_67426_3147.png",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "auto"
     },
     {
@@ -171,7 +84,7 @@
       "end": "2027-01-17",
       "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143317",
       "image": "https://cdn.e-science.co.kr/news/photo/202612/143317_76629_4734.jpg",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "auto"
     },
     {
@@ -188,7 +101,7 @@
       "end": "2027-01-22",
       "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174405",
       "image": "https://cdn.choicenews.co.kr/news/photo/202612/174405_133981_2523.jpg",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "auto"
     },
     {
@@ -205,24 +118,7 @@
       "end": "2027-01-31",
       "url": "https://www.msn.com/ko-kr/news/other/cu-%EB%9D%BC%EB%A9%B4%EB%8F%84-%EC%B0%A8%EB%B3%84%ED%99%94-%EC%8A%B9%EB%B6%80-%EC%B9%98%ED%8A%B8%ED%82%A4-100%EB%A7%8C%EA%B0%9C-%ED%8C%94%EB%A0%B8%EB%8B%A4/ar-AA2kvgRX",
       "image": null,
-      "checked": "2026-12-31",
-      "source": "auto"
-    },
-    {
-      "brand": "SKT",
-      "category": "통신사",
-      "title": "SKT, 크리스마스·연말 혜택 풍성…외식비·해외여행 부담 낮춘다",
-      "benefit": "40% 할인",
-      "how": "매장 방문",
-      "conditions": [
-        "12.21~1.31"
-      ],
-      "score": 40,
-      "start": "2026-12-21",
-      "end": "2027-01-31",
-      "url": "https://www.apnews.kr/news/articleView.html?idxno=3054424",
-      "image": "https://cdn.apnews.kr/news/photo/202612/3054424_89351_4257.jpg",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "source": "auto"
     }
   ]
