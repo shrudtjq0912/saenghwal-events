@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T15:46+09:00",
-  "count": 15,
+  "updated": "2026-12-31T20:32+09:00",
+  "count": 13,
   "events": [
     {
       "brand": "스타벅스",
@@ -39,24 +39,6 @@
     {
       "brand": "세븐일레븐",
       "category": "편의점",
-      "title": "세븐일레븐, ‘연말 홈파티 치킨’ 행사로 8천 원대 혜택…앱 주문·콜라 증정 이벤트도",
-      "benefit": "최대 13% 할인",
-      "how": "앱에서 주문",
-      "conditions": [
-        "12.25~12.31",
-        "앱 주문 시"
-      ],
-      "score": 13,
-      "start": "2026-12-25",
-      "end": "2026-12-31",
-      "url": "https://www.bizwnews.com/news/articleView.html?idxno=155987",
-      "image": "https://cdn.bizwnews.com/news/photo/202612/155987_174240_5135.jpg",
-      "checked": "2026-12-31",
-      "source": "auto"
-    },
-    {
-      "brand": "세븐일레븐",
-      "category": "편의점",
       "title": "세븐일레븐, 연말 맞아 글로벌 디저트 7종 할인",
       "benefit": "20% 할인",
       "how": "조건 확인",
@@ -68,6 +50,23 @@
       "end": "2026-12-31",
       "url": "https://www.yna.co.kr/view/AKR20261213016500030",
       "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213016500030_01_i_P4.jpg",
+      "checked": "2026-12-31",
+      "source": "auto"
+    },
+    {
+      "brand": "세븐일레븐",
+      "category": "편의점",
+      "title": "세븐일레븐, 와인·위스키 173종 할인…최대 40%",
+      "benefit": "최대 40% 할인",
+      "how": "조건 확인",
+      "conditions": [
+        "12.16~12.31"
+      ],
+      "score": 40,
+      "start": "2026-12-16",
+      "end": "2026-12-31",
+      "url": "https://www.newspim.com/news/view/20261216000226",
+      "image": "https://img.newspim.com/news/2026/12/16/2612160903297430_t1.jpg",
       "checked": "2026-12-31",
       "source": "auto"
     },
@@ -90,23 +89,6 @@
       "source": "auto"
     },
     {
-      "brand": "SKT",
-      "category": "통신사",
-      "title": "SKT, 연말 맞아 외식 최대 50% 할인…해외 로밍 혜택도 확대",
-      "benefit": "최대 50% 할인",
-      "how": "조건 확인",
-      "conditions": [
-        "12.21~12.31"
-      ],
-      "score": 50,
-      "start": "2026-12-21",
-      "end": "2026-12-31",
-      "url": "https://www.newspim.com/news/view/20261221000209",
-      "image": "https://img.newspim.com/news/2026/12/21/2612210936056240_t1.jpg",
-      "checked": "2026-12-31",
-      "source": "auto"
-    },
-    {
       "brand": "KT",
       "category": "통신사",
       "title": "KT·LG유플러스 연말 혜택…빵집 4,000원 할인·휴대폰결제 최대 3만원",
@@ -121,23 +103,6 @@
       "end": "2026-12-31",
       "url": "https://www.reviewtimes.co.kr/news/articleView.html?idxno=13836",
       "image": "https://cdn.reviewtimes.co.kr/news/photo/202612/13836_84518_013.jpg",
-      "checked": "2026-12-31",
-      "source": "auto"
-    },
-    {
-      "brand": "쿠팡이츠",
-      "category": "배달",
-      "title": "쿠팡이츠, 와우회원 외식 할인…내년 1월 3일까지 최대 1만원",
-      "benefit": "3,000원 할인",
-      "how": "배달 주문",
-      "conditions": [
-        "12.14~1.3"
-      ],
-      "score": 12,
-      "start": "2026-12-14",
-      "end": "2027-01-03",
-      "url": "https://www.newspim.com/news/view/20261214001154",
-      "image": "https://img.newspim.com/news/2026/12/14/2612141629319260_t1.jpg",
       "checked": "2026-12-31",
       "source": "auto"
     },
@@ -244,19 +209,19 @@
       "source": "auto"
     },
     {
-      "brand": "NH농협카드",
-      "category": "결제수단",
-      "title": "농협카드, 해외여행객 대상 유니온페이 즉시할인 이벤트 열어",
-      "benefit": "최대 13% 할인",
-      "how": "농협카드 결제",
+      "brand": "SKT",
+      "category": "통신사",
+      "title": "SKT, 크리스마스·연말 혜택 풍성…외식비·해외여행 부담 낮춘다",
+      "benefit": "40% 할인",
+      "how": "매장 방문",
       "conditions": [
-        "12.20~3.15"
+        "12.21~1.31"
       ],
-      "score": 13,
-      "start": "2026-12-20",
-      "end": "2027-03-15",
-      "url": "https://www.bizwnews.com/news/articleView.html?idxno=155807",
-      "image": "https://cdn.bizwnews.com/news/photo/202612/155807_174042_2319.jpg",
+      "score": 40,
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "url": "https://www.apnews.kr/news/articleView.html?idxno=3054424",
+      "image": "https://cdn.apnews.kr/news/photo/202612/3054424_89351_4257.jpg",
       "checked": "2026-12-31",
       "source": "auto"
     }
