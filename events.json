@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:48+09:00",
+  "updated": "2027-01-02T02:38+09:00",
   "count": 8,
   "events": [
     {
@@ -16,7 +16,7 @@
       "end": "2027-01-03",
       "url": "https://www.newspim.com/news/view/20261214001154",
       "image": "https://img.newspim.com/news/2026/12/14/2612141629319260_t1.jpg",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "source": "auto"
     },
     {
@@ -33,7 +33,7 @@
       "end": "2027-01-03",
       "url": "https://www.m-i.kr/news/articleView.html?idxno=2033628",
       "image": "https://cdn.m-i.kr/news/photo/202612/2033628_2034933_1044.jpg",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "source": "auto"
     },
     {
@@ -50,7 +50,7 @@
       "end": "2027-01-10",
       "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500647",
       "image": "https://cdn.specialtimes.co.kr/news/photo/202612/500647_481284_91.jpg",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "source": "auto"
     },
     {
@@ -67,7 +67,7 @@
       "end": "2027-01-13",
       "url": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
       "image": "https://cdn.nanumy.co.kr/news/photo/202612/4012521_67426_3147.png",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "source": "auto"
     },
     {
@@ -84,7 +84,7 @@
       "end": "2027-01-17",
       "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143317",
       "image": "https://cdn.e-science.co.kr/news/photo/202612/143317_76629_4734.jpg",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "source": "auto"
     },
     {
@@ -101,7 +101,7 @@
       "end": "2027-01-22",
       "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174405",
       "image": "https://cdn.choicenews.co.kr/news/photo/202612/174405_133981_2523.jpg",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "source": "auto"
     },
     {
@@ -119,7 +119,7 @@
       "end": "2027-01-31",
       "url": "https://www.bizwnews.com/news/articleView.html?idxno=156800",
       "image": "https://cdn.bizwnews.com/news/photo/202612/156800_175222_1823.jpg",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "source": "auto"
     },
     {
@@ -136,7 +136,7 @@
       "end": "2027-02-14",
       "url": "https://www.newspim.com/news/view/20261215000867",
       "image": "https://img.newspim.com/news/2026/12/15/2612151458232180_586_tc.jpg",
-      "checked": "2027-01-01",
+      "checked": "2027-01-02",
       "source": "auto"
     }
   ]
