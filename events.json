@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T02:25+09:00",
-  "count": 7,
+  "updated": "2027-01-01T16:12+09:00",
+  "count": 8,
   "events": [
     {
       "brand": "쿠팡이츠",
@@ -107,17 +107,35 @@
     {
       "brand": "CU",
       "category": "편의점",
-      "title": "CU, 라면도 차별화 승부…'치트키' 100만개 팔렸다",
-      "benefit": "최대 50% 할인",
-      "how": "조건 확인",
+      "title": "CU, ‘치트키’ 라면 100만개 판매...신제품 2종·최대 66% 할인",
+      "benefit": "최대 66% 할인",
+      "how": "우리카드 결제",
       "conditions": [
-        "1.1~1.31"
+        "1.1~1.31",
+        "우리카드 결제 시"
       ],
-      "score": 50,
+      "score": 66,
       "start": "2027-01-01",
       "end": "2027-01-31",
-      "url": "https://www.msn.com/ko-kr/news/other/cu-%EB%9D%BC%EB%A9%B4%EB%8F%84-%EC%B0%A8%EB%B3%84%ED%99%94-%EC%8A%B9%EB%B6%80-%EC%B9%98%ED%8A%B8%ED%82%A4-100%EB%A7%8C%EA%B0%9C-%ED%8C%94%EB%A0%B8%EB%8B%A4/ar-AA2kvgRX",
-      "image": null,
+      "url": "https://www.bizwnews.com/news/articleView.html?idxno=156800",
+      "image": "https://cdn.bizwnews.com/news/photo/202612/156800_175222_1823.jpg",
+      "checked": "2027-01-01",
+      "source": "auto"
+    },
+    {
+      "brand": "하나카드",
+      "category": "결제수단",
+      "title": "하나카드, 새해맞이 트래블로그 이벤트…환전·해외결제 혜택 제공",
+      "benefit": "20% 적립",
+      "how": "하나카드 결제",
+      "conditions": [
+        "12.15~2.14"
+      ],
+      "score": 20,
+      "start": "2026-12-15",
+      "end": "2027-02-14",
+      "url": "https://www.newspim.com/news/view/20261215000867",
+      "image": "https://img.newspim.com/news/2026/12/15/2612151458232180_586_tc.jpg",
       "checked": "2027-01-01",
       "source": "auto"
     }
