@@ -1,24 +1,7 @@
 {
-  "updated": "2027-01-02T02:38+09:00",
+  "updated": "2027-01-02T15:43+09:00",
   "count": 8,
   "events": [
-    {
-      "brand": "쿠팡이츠",
-      "category": "배달",
-      "title": "쿠팡이츠, 와우회원 외식 할인…내년 1월 3일까지 최대 1만원",
-      "benefit": "3,000원 할인",
-      "how": "배달 주문",
-      "conditions": [
-        "12.14~1.3"
-      ],
-      "score": 12,
-      "start": "2026-12-14",
-      "end": "2027-01-03",
-      "url": "https://www.newspim.com/news/view/20261214001154",
-      "image": "https://img.newspim.com/news/2026/12/14/2612141629319260_t1.jpg",
-      "checked": "2027-01-02",
-      "source": "auto"
-    },
     {
       "brand": "버거킹",
       "category": "버거",
@@ -136,6 +119,24 @@
       "end": "2027-02-14",
       "url": "https://www.newspim.com/news/view/20261215000867",
       "image": "https://img.newspim.com/news/2026/12/15/2612151458232180_586_tc.jpg",
+      "checked": "2027-01-02",
+      "source": "auto"
+    },
+    {
+      "brand": "NH농협카드",
+      "category": "결제수단",
+      "title": "NH농협카드, 겨울 해외여행객 잡는다…유니온페이 결제 시 최대 10% 할인",
+      "benefit": "최대 10% 할인 (최대 50,000원)",
+      "how": "유니온페이 결제",
+      "conditions": [
+        "12.18~3.15",
+        "유니온페이 결제 시"
+      ],
+      "score": 10,
+      "start": "2026-12-18",
+      "end": "2027-03-15",
+      "url": "https://www.newspim.com/news/view/20261218000499",
+      "image": "https://img.newspim.com/news/2026/12/18/2612181048387670_534_tc.jpg",
       "checked": "2027-01-02",
       "source": "auto"
     }
